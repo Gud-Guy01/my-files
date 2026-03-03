@@ -1,4 +1,4 @@
-This is XeTeX, Version 3.141592653-2.6-0.999998 (MiKTeX 26.1) (preloaded format=xelatex 2026.2.21)  27 FEB 2026 03:31
+This is XeTeX, Version 3.141592653-2.6-0.999998 (MiKTeX 26.1) (preloaded format=xelatex 2026.2.21)  3 MAR 2026 08:26
 entering extended mode
  restricted \write18 enabled.
  file:line:error style messages enabled.
@@ -1386,20 +1386,22 @@ Package minitoc Info: I0007
 Package minitoc Info: I0007
 (minitoc)             Horizontal rules are activated 
 (minitoc)             for the sectlots on input line 14.
-\openout2 = `substructure1.aux'.
-
-(substructure1.tex
-Overfull \hbox (4.73502pt too wide) in paragraph at lines 8--8
- \TU/lmr/bx/n/100 GRADE 
- []
-
 (C:\Users\GooDGuy\AppData\Local\Programs\MiKTeX\tex/generic/stringenc\se-ascii-print.def
 File: se-ascii-print.def 2019/11/29 v1.12 stringenc: Printable ASCII characters
 ) [1
 
+]
+\openout2 = `substructure1.aux'.
+
+ (substructure1.tex [2
 
 
-] [2
+]
+Overfull \hbox (4.73502pt too wide) in paragraph at lines 8--8
+ \TU/lmr/bx/n/100 GRADE 
+ []
+
+[1] [2
 
 ]
 *geometry* verbose mode - [ newgeometry ] result:
@@ -1881,12 +1883,12 @@ LaTeX Font Warning: Size substitutions with differences
 
  ) 
 Here is how much of TeX's memory you used:
- 51960 strings out of 402982
- 1190221 string characters out of 5448059
- 1997593 words of memory out of 5000000
- 79817 multiletter control sequences out of 15000+600000
- 641216 words of font info for 126 fonts, out of 8000000 for 9000
+ 51963 strings out of 402982
+ 1190319 string characters out of 5448059
+ 1997604 words of memory out of 5000000
+ 79818 multiletter control sequences out of 15000+600000
+ 641224 words of font info for 127 fonts, out of 8000000 for 9000
  1348 hyphenation exceptions out of 8191
  89i,17n,118p,816b,2401s stack positions out of 10000i,1000n,20000p,200000b,200000s
 
-Output written on main1.xdv (63 pages, 1169896 bytes).
+Output written on main1.xdv (65 pages, 1170796 bytes).
