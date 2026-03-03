@@ -1,0 +1,19 @@
+# Fdb version 4
+["xdvipdfmx"] 0 "main.xdv" "main.pdf" "main" 0 -1
+  "main.xdv" 0 -1 0 "xelatex"
+  (generated)
+  "main.pdf"
+  (rewritten before read)
+["xelatex"] 1772545226.97009 "c:/Drive D/overleaf/Book_at_senior_high_level/Math-Grade10/main.tex" "main.xdv" "main" 1772545227.428 2
+  "C:/Users/GooDGuy/AppData/Local/MiKTeX/miktex/data/le/xetex/xelatex.fmt" 1771619746 27177918 d2c5745a63826dabbcfaafd2394f2267 ""
+  "C:/Users/GooDGuy/AppData/Local/Programs/MiKTeX/tex/latex/base/bk12.clo" 1761900684 8285 eb2e07a9e456f2e445aaaabcc61b0d24 ""
+  "C:/Users/GooDGuy/AppData/Local/Programs/MiKTeX/tex/latex/base/book.cls" 1761900684 23268 0045640547c14751e547e94fe4a0e0a8 ""
+  "Math-Grade10/Structuremathgrade10.tex" 0 -1 0 ""
+  "c:/Drive D/overleaf/Book_at_senior_high_level/Math-Grade10/main.tex" 1771654324 441 7fed111a3ab05d3ab1d51371f6e36f9c ""
+  "main.aux" 1772545218 32 3985256e7290058c681f74d7a3565a19 "xelatex"
+  "main.tex" 1771654324 441 7fed111a3ab05d3ab1d51371f6e36f9c ""
+  (generated)
+  "main.aux"
+  "main.log"
+  "main.xdv"
+  (rewritten before read)
