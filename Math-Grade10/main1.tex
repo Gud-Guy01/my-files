@@ -1,0 +1,29 @@
+% !TeX root = main1.tex
+\documentclass[12pt,twoside,a4paper,openany]{book}
+% Optional: keep a global ToC, but make it optional during drafting
+% \newif\ifshowfulltoc
+% \showfulltocfalse   % ← set to true only when you want full ToC
+\setcounter{totalnumber}{50}
+\setcounter{topnumber}{50}
+\setcounter{bottomnumber}{50}
+\setcounter{secnumdepth}{5}
+\setcounter{tocdepth}{1}
+
+\input{../structure4all.tex}
+
+\begin{document}
+% Activate mini-toc for all chapters
+\include{substructure1}
+% Uncomment chapters one by one as needed
+\setcounter{minitocdepth}{2}
+\include{chapter1-math/ch1}
+\include{chapter2-math/ch2}
+\include{chapter3-math/ch3}
+\include{chapter4-math/ch4}
+\include{chapter5-math/ch5}
+\include{chapter6-math/ch6}
+\include{chapter7-math/ch7}
+\include{chapter8-math/ch8}
+\include{chapter9-math/ch9}
+
+\end{document}

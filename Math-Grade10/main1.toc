@@ -1,0 +1,680 @@
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\@ifundefined {etoctocstyle}{\let \etoc@startlocaltoc \@gobble \let \etoc@settocdepth \@gobble \let \etoc@depthtag \@gobble \let \etoc@setlocaltop \@gobble }{}
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\contentsline {chapter}{\numberline {1}Polynomials}{1}{chapter.1}%
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\contentsline {section}{\textcolor {red}{\textbf {Lesson}} 1: \textcolor {blue}{Polynomials}}{2}{lesson.1.1}%
+\contentsline {section}{\numberline {1.1}Notation}{2}{section.1.1.1}%
+\contentsline {subsection}{\numberline {1.1.1}Monomial}{2}{subsection.1.1.1.1}%
+\xpg@aux {}{khmer}
+\xpg@aux {}{english}
+\contentsline {subsection}{\numberline {1.1.2}Like term monomials}{2}{subsection.1.1.1.2}%
+\xpg@aux {}{khmer}
+\xpg@aux {}{english}
+\contentsline {subsection}{\numberline {1.1.3}Degree of a Monomial}{2}{subsection.1.1.1.3}%
+\xpg@aux {}{khmer}
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\contentsline {subsection}{\numberline {1.1.4}The Method of Adding and Subtracting Monomials}{3}{subsection.1.1.1.4}%
+\xpg@aux {}{khmer}
+\xpg@aux {}{english}
+\contentsline {subsection}{\numberline {1.1.5}The Method of Multiply Monomial}{3}{subsection.1.1.1.5}%
+\xpg@aux {}{khmer}
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\contentsline {section}{\textcolor {red}{\textbf {Lesson}} 2: \textcolor {blue}{Division of Polynomials}}{4}{lesson.1.2}%
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\contentsline {chapter}{\numberline {2}Logic, Sets, and Numbers}{5}{chapter.2}%
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\contentsline {section}{\textcolor {red}{\textbf {Lesson}} 1: \textcolor {blue}{Logic}}{7}{lesson.2.1}%
+\contentsline {section}{\numberline {1.1}Propositions}{7}{section.2.1.1}%
+\contentsline {section}{\numberline {1.2}Logical Connectives}{7}{section.2.1.2}%
+\contentsline {subsection}{\numberline {1.2.1}Connective AND ({$\land $)}}{7}{subsection.2.1.2.1}%
+\contentsline {subsection}{\numberline {1.2.2}Connective OR ({$\lor $)}}{7}{subsection.2.1.2.2}%
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\contentsline {subsection}{\numberline {1.2.3}Connective NOT ({$\bar {}$})}{8}{subsection.2.1.2.3}%
+\contentsline {subsection}{\numberline {1.2.4}Connective Implication ({$\DOTSB \tmspace +\thickmuskip {.2777em}\DOTSB \Relbar \joinrel \Rightarrow \tmspace +\thickmuskip {.2777em}$)}}{8}{subsection.2.1.2.4}%
+\contentsline {subsection}{\numberline {1.2.5}Connective Equivalence ({$\DOTSB \tmspace +\thickmuskip {.2777em}\DOTSB \Leftarrow \joinrel \Rightarrow \tmspace +\thickmuskip {.2777em}$})}{8}{subsection.2.1.2.5}%
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\contentsline {section}{\numberline {1.3}Types of Mathematical Proofs}{9}{section.2.1.3}%
+\contentsline {subsection}{\numberline {1.3.1}Direct Proof}{9}{subsection.2.1.3.1}%
+\contentsline {subsection}{\numberline {1.3.2}Proof by Contrapositive}{9}{subsection.2.1.3.2}%
+\contentsline {subsection}{\numberline {1.3.3}Proof by Contradiction}{9}{subsection.2.1.3.3}%
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\contentsline {subsection}{\numberline {1.3.4}Proof by Counterexample}{10}{subsection.2.1.3.4}%
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\contentsline {subsection}{\numberline {1.3.5}Proof of Biconditional Statement}{11}{subsection.2.1.3.5}%
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\contentsline {section}{\textcolor {red}{\textbf {Lesson}} 2: \textcolor {blue}{Sets}}{12}{lesson.2.2}%
+\contentsline {section}{\numberline {2.1}Concept of a Set}{12}{section.2.2.1}%
+\xpg@aux {}{khmer}
+\xpg@aux {}{english}
+\contentsline {subsection}{\numberline {2.1.1}Defining a Set}{12}{subsection.2.2.1.1}%
+\contentsline {subsubsection}{\numberline {2.1.1.1}Roster/Listing Method}{12}{subsubsection.2.2.1.1.1}%
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\contentsline {subsubsection}{\numberline {2.1.1.2}Set-Builder Form}{13}{subsubsection.2.2.1.1.2}%
+\contentsline {subsection}{\numberline {2.1.2}Finite and Infinite Sets}{13}{subsection.2.2.1.2}%
+\contentsline {subsubsection}{\numberline {2.1.2.1}Finite Set}{13}{subsubsection.2.2.1.2.1}%
+\contentsline {subsubsection}{\numberline {2.1.2.2}Infinite Set}{13}{subsubsection.2.2.1.2.2}%
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\contentsline {subsection}{\numberline {2.1.3}Sets with Non-numeric Elements}{14}{subsection.2.2.1.3}%
+\contentsline {subsection}{\numberline {2.1.4}Set Relationship}{14}{subsection.2.2.1.4}%
+\contentsline {subsubsection}{\numberline {2.1.4.1}Equal Sets ({\khmerfont {សំណុំស្មើរគ្នា}})}{14}{subsubsection.2.2.1.4.1}%
+\contentsline {subsubsection}{\numberline {2.1.4.2}Subset ({\khmerfont សំណុំរង})}{14}{subsubsection.2.2.1.4.2}%
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\contentsline {subsubsection}{\numberline {2.1.4.3}Universal Set ({\khmerfont សំណុំសកល})}{15}{subsubsection.2.2.1.4.3}%
+\contentsline {subsubsection}{\numberline {2.1.4.4}Complement of a Set ({\khmerfont សំណុំរងបំពេញ})}{15}{subsubsection.2.2.1.4.4}%
+\contentsline {section}{\numberline {2.2}Set Operation ({\khmerfont ប្រមាណវិធីលើសំណុំ})}{15}{section.2.2.2}%
+\contentsline {subsection}{\numberline {2.2.1}Intersection ({{\khmerfont ប្រសព្វនៃសំណុំ} $\cap $})}{15}{subsection.2.2.2.1}%
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\contentsline {subsection}{\numberline {2.2.2}Union ({\khmerfont ប្រជុំនៃសំណុំ} $ \cup $)}{16}{subsection.2.2.2.2}%
+\contentsline {section}{\numberline {2.3}Properties of Set Operation}{16}{section.2.2.3}%
+\xpg@aux {}{khmer}
+\xpg@aux {}{english}
+\contentsline {subsection}{\numberline {2.3.1}De Morgan ({{\khmerfont លក្ខណៈដឺម៉ះហ្គង់}})}{16}{subsection.2.2.3.1}%
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\contentsline {subsection}{\numberline {2.3.2}Associative property ({{\khmerfont លក្ខណៈផ្គុំ}})}{17}{subsection.2.2.3.2}%
+\contentsline {subsection}{\numberline {2.3.3}Distributive property ({{\khmerfont លក្ខណៈបំបែក}})}{17}{subsection.2.2.3.3}%
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\contentsline {section}{\textcolor {red}{\textbf {Lesson}} 3: \textcolor {blue}{Numbers}}{18}{lesson.2.3}%
+\contentsline {section}{\numberline {3.1}Real Numbers ({{\khmerfont ចំនួនពិត}})}{18}{section.2.3.1}%
+\contentsline {subsection}{\numberline {3.1.1}The Number Line ({{\khmerfont {បន្ទាត់ចំនួន}}})}{18}{subsection.2.3.1.1}%
+\contentsline {subsection}{\numberline {3.1.2}Comparing Real Numbers}{18}{subsection.2.3.1.2}%
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\contentsline {subsection}{\numberline {3.1.3}Absolute Value ({{\khmerfont តម្លៃដាច់ខាត}})}{19}{subsection.2.3.1.3}%
+\contentsline {section}{\numberline {3.2}Classification of Real Numbers}{19}{section.2.3.2}%
+\xpg@aux {}{khmer}
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\contentsline {subsection}{\numberline {3.2.1}Rational Number}{20}{subsection.2.3.2.1}%
+\contentsline {subsection}{\numberline {3.2.2}Irrational Numbers}{20}{subsection.2.3.2.2}%
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\contentsline {subsection}{\numberline {3.2.3}Integers}{21}{subsection.2.3.2.3}%
+\contentsline {subsection}{\numberline {3.2.4}Whole Numbers}{21}{subsection.2.3.2.4}%
+\contentsline {subsection}{\numberline {3.2.5}Natural Number}{21}{subsection.2.3.2.5}%
+\contentsline {section}{\numberline {3.3}Radical Expressions ({{\khmerfont កន្សោមដែលមានរ៉ាឌីកាល់}})}{21}{section.2.3.3}%
+\contentsline {subsection}{\numberline {3.3.1}Square Root of Positive Real Number or Zero}{21}{subsection.2.3.3.1}%
+\xpg@aux {}{khmer}
+\xpg@aux {}{english}
+\contentsline {subsection}{\numberline {3.3.2}Product and Quotient of Square Roots}{21}{subsection.2.3.3.2}%
+\xpg@aux {}{khmer}
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\contentsline {subsection}{\numberline {3.3.3}Comparing Two Positive Square Roots}{22}{subsection.2.3.3.3}%
+\contentsline {subsection}{\numberline {3.3.4}Rationalizing the Denominator}{22}{subsection.2.3.3.4}%
+\xpg@aux {}{khmer}
+\xpg@aux {}{english}
+\contentsline {subsection}{\numberline {3.3.5}Simplifying Double Radicals ({{\khmerfont {ការសម្រួលរ៉ាឌីកាល់ពីរជាន់}}})}{22}{subsection.2.3.3.5}%
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\contentsline {section}{\numberline {3.4}Numeral System ({{\khmerfont ប្រព័ន្ធរបាប់}})}{23}{section.2.3.4}%
+\contentsline {subsection}{\numberline {3.4.1}Base 10 System (Decimal System)}{23}{subsection.2.3.4.1}%
+\contentsline {subsection}{\numberline {3.4.2}Base 2 System (Binary System)}{23}{subsection.2.3.4.2}%
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\contentsline {subsection}{\numberline {3.4.3}Converting Binary to Decimal}{24}{subsection.2.3.4.3}%
+\contentsline {subsection}{\numberline {3.4.4}Converting Decimal to Binary}{24}{subsection.2.3.4.4}%
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\contentsline {chapter}{\numberline {3}Equations and Inequalities}{25}{chapter.3}%
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\contentsline {section}{\textcolor {red}{\textbf {Lesson}} 1: \textcolor {blue}{Quadratic Equations in One Variable}}{27}{lesson.3.1}%
+\xpg@aux {}{khmer}
+\xpg@aux {}{english}
+\contentsline {section}{\numberline {1.1}Complex Numbers ({\khmerfont ចំនួនកុំផ្លិច})}{27}{section.3.1.1}%
+\contentsline {subsection}{\numberline {1.1.1}Imaginary Unit ({\khmerfont ឯកតានិមិត្ត})}{27}{subsection.3.1.1.1}%
+\contentsline {subsection}{\numberline {1.1.2}Square Root of a Negative Number }{27}{subsection.3.1.1.2}%
+\xpg@aux {}{khmer}
+\xpg@aux {}{english}
+\contentsline {subsection}{\numberline {1.1.3}Definition of Complex Number}{27}{subsection.3.1.1.3}%
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\contentsline {subsection}{\numberline {1.1.4}Equality of Complex Numbers ({\khmerfont ចំនួនកុំផ្លិចស្មើគ្នា})}{28}{subsection.3.1.1.4}%
+\contentsline {subsection}{\numberline {1.1.5}Operations on Complex Numbers}{28}{subsection.3.1.1.5}%
+\xpg@aux {}{khmer}
+\xpg@aux {}{english}
+\contentsline {subsubsection}{\numberline {1.1.5.1}Addition and Subtraction ({\khmerfont វិធីបូក និង វិធីដក})}{28}{subsubsection.3.1.1.5.1}%
+\contentsline {subsubsection}{\numberline {1.1.5.2}Multiplication of Complex Numbers ({\khmerfont វិធីគុណ})}{28}{subsubsection.3.1.1.5.2}%
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\contentsline {subsubsection}{\numberline {1.1.5.3}Complex Conjugate ({\khmerfont ចំនួនកុំផ្លិចឆ្លាស់})}{29}{subsubsection.3.1.1.5.3}%
+\contentsline {subsection}{\numberline {1.1.6}Division of Complex Numbers ({\khmerfont វិធីចែកចំនួនកុំផ្លិច})}{29}{subsection.3.1.1.6}%
+\contentsline {section}{\numberline {1.2}Solving Quadratic Equations}{29}{section.3.1.2}%
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\contentsline {subsection}{\numberline {1.2.1}Solving by Factoring ({\khmerfont ដោះស្រាយតាមផលគុណកត្តា})}{30}{subsection.3.1.2.1}%
+\contentsline {subsection}{\numberline {1.2.2}Solving by Square Root Method ({\khmerfont តាមលក្ខណៈឬសការេ})}{30}{subsection.3.1.2.2}%
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\xpg@aux {}{khmer}
+\xpg@aux {}{english}
+\xpg@aux {}{khmer}
+\contentsline {subsection}{\numberline {1.2.3}Completing the Square ({\khmerfont បំពេញជាការេទ្វេធា})}{31}{subsection.3.1.2.3}%
+\xpg@aux {}{khmer}
+\xpg@aux {}{english}
+\contentsline {section}{\numberline {1.3}The Quadratic Formula for one variable.}{31}{section.3.1.3}%
+\xpg@aux {}{khmer}
+\xpg@aux {}{english}
+\xpg@aux {}{khmer}
+\xpg@aux {}{english}
+\xpg@aux {}{khmer}
+\xpg@aux {}{english}
+\xpg@aux {}{khmer}
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\xpg@aux {}{khmer}
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\contentsline {section}{\numberline {1.4}Relationship Between Roots and Coefficients}{33}{section.3.1.4}%
+\contentsline {subsection}{\numberline {1.4.1}Sum and Product of Roots}{33}{subsection.3.1.4.1}%
+\xpg@aux {}{khmer}
+\xpg@aux {}{english}
+\contentsline {subsubsection}{\numberline {1.4.1.1}Applications}{33}{subsubsection.3.1.4.1.1}%
+\xpg@aux {}{khmer}
+\xpg@aux {}{english}
+\xpg@aux {}{khmer}
+\xpg@aux {}{english}
+\contentsline {subsection}{\numberline {1.4.2}Factoring Quadratic Expression}{33}{subsection.3.1.4.2}%
+\xpg@aux {}{khmer}
+\xpg@aux {}{english}
+\xpg@aux {}{khmer}
+\xpg@aux {}{english}
+\xpg@aux {}{khmer}
+\xpg@aux {}{english}
+\xpg@aux {}{khmer}
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\contentsline {subsection}{\numberline {1.4.3}Forming Equation from Roots}{34}{subsection.3.1.4.3}%
+\xpg@aux {}{khmer}
+\xpg@aux {}{english}
+\contentsline {section}{\numberline {1.5}Applications of Quadratic Equations}{34}{section.3.1.5}%
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\contentsline {section}{\textcolor {red}{\textbf {Lesson}} 2: \textcolor {blue}{Irrational and Higher-Degree Equations}}{35}{lesson.3.2}%
+\contentsline {section}{\numberline {2.1}{{\khmerfont សមីការអសនិទាន}}{}}{35}{section.3.2.1}%
+\xpg@aux {}{khmer}
+\xpg@aux {}{english}
+\xpg@aux {}{khmer}
+\xpg@aux {}{english}
+\contentsline {subsection}{\numberline {2.1.1}{\khmerfont សមីការសនិទានដែលមានរាង} $\sqrt {f(x)} = a, (a\geq 0)$}{35}{subsection.3.2.1.1}%
+\xpg@aux {}{khmer}
+\xpg@aux {}{english}
+\contentsline {subsection}{\numberline {2.1.2}{\khmerfont សមីការអសនិទានដែលមានទម្រង់} $\sqrt {f(x)} = g(x)$}{35}{subsection.3.2.1.2}%
+\xpg@aux {}{khmer}
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\contentsline {subsection}{\numberline {2.1.3}{\khmerfont ការអនុវត្ត}}{36}{subsection.3.2.1.3}%
+\contentsline {section}{\numberline {2.2}{\khmerfont សមីការដឺក្រេលំដាប់ខ្ពស់ងាយ}}{36}{section.3.2.2}%
+\contentsline {section}{\numberline {2.3}{\khmerfont ទ្រឹស្តីបទសំណល់និងទ្រឹស្តីបទផលគុណកត្តា}}{36}{section.3.2.3}%
+\xpg@aux {}{khmer}
+\xpg@aux {}{english}
+\xpg@aux {}{khmer}
+\xpg@aux {}{english}
+\xpg@aux {}{khmer}
+\xpg@aux {}{english}
+\xpg@aux {}{khmer}
+\xpg@aux {}{english}
+\xpg@aux {}{khmer}
+\xpg@aux {}{english}
+\xpg@aux {}{khmer}
+\xpg@aux {}{english}
+\xpg@aux {}{khmer}
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\contentsline {section}{\numberline {2.4}{\khmerfont ការដោះស្រាយសមីការដឺក្រេលំដាប់ខ្ពស់ ដោយប្រើទ្រឹស្តីបទកត្តា}}{37}{section.3.2.4}%
+\xpg@aux {}{khmer}
+\xpg@aux {}{english}
+\contentsline {section}{\numberline {2.5}{\khmerfont ការអនុវត្តសមីការដឺក្រេលំដាប់ខ្ពស់}}{37}{section.3.2.5}%
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\contentsline {section}{\textcolor {red}{\textbf {Lesson}} 3: \textcolor {blue}{Systems of Equations}}{38}{lesson.3.3}%
+\contentsline {section}{\numberline {3.1}{\khmerfont ប្រព័ន្ធសមីការដឺក្រេទី $1$ មានបីអញ្ញាត}}{38}{section.3.3.1}%
+\xpg@aux {}{khmer}
+\xpg@aux {}{english}
+\xpg@aux {}{khmer}
+\xpg@aux {}{english}
+\contentsline {section}{\numberline {3.2}{\khmerfont ប្រព័ន្ធសមីការដឺក្រេទី $1$ និងសមីការដឺក្រេទី $2$ }}{38}{section.3.3.2}%
+\xpg@aux {}{khmer}
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\xpg@aux {}{khmer}
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\contentsline {section}{\textcolor {red}{\textbf {Lesson}} 4: \textcolor {blue}{Inequalities \& Systems of Inequalities}}{40}{lesson.3.4}%
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\contentsline {chapter}{\numberline {4}Plane Geometry}{41}{chapter.4}%
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\contentsline {chapter}{\numberline {5}Trigonometric Ratios}{42}{chapter.5}%
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\contentsline {section}{\textcolor {red}{\textbf {Lesson}} 1: \textcolor {blue}{Trigonometric Ratios}}{43}{lesson.5.1}%
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\contentsline {section}{\textcolor {red}{\textbf {Lesson}} 2: \textcolor {blue}{Applications of Trigonometric Ratios}}{44}{lesson.5.2}%
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\contentsline {chapter}{\numberline {6}Functions}{45}{chapter.6}%
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\contentsline {section}{\textcolor {red}{\textbf {Lesson}} 1: \textcolor {blue}{Functions and Graphs}}{46}{lesson.6.1}%
+\contentsline {section}{\numberline {1.1}Notation of Functions}{46}{section.6.1.1}%
+\xpg@aux {}{khmer}
+\xpg@aux {}{english}
+\xpg@aux {}{khmer}
+\xpg@aux {}{english}
+\xpg@aux {}{khmer}
+\xpg@aux {}{english}
+\xpg@aux {}{khmer}
+\xpg@aux {}{english}
+\contentsline {section}{\numberline {1.2}{\khmerfont ដែនកំណត់និងសំណុំរូបភាព}}{46}{section.6.1.2}%
+\xpg@aux {}{khmer}
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\contentsline {section}{\numberline {1.3}{\khmerfont អនុគមន៍កើននិងអនុគមន៍ចុះ}}{47}{section.6.1.3}%
+\xpg@aux {}{khmer}
+\xpg@aux {}{english}
+\xpg@aux {}{khmer}
+\xpg@aux {}{english}
+\xpg@aux {}{khmer}
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\contentsline {section}{\numberline {1.4}{\khmerfont ក្រាបនៃអនុគមន៍}}{48}{section.6.1.4}%
+\xpg@aux {}{khmer}
+\xpg@aux {}{english}
+\contentsline {section}{\numberline {1.5}{\khmerfont អនុគមន៍ច្រាស}}{48}{section.6.1.5}%
+\xpg@aux {}{khmer}
+\xpg@aux {}{english}
+\xpg@aux {}{khmer}
+\xpg@aux {}{english}
+\xpg@aux {}{khmer}
+\xpg@aux {}{english}
+\xpg@aux {}{khmer}
+\xpg@aux {}{english}
+\xpg@aux {}{khmer}
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\contentsline {section}{\textcolor {red}{\textbf {Lesson}} 2: \textcolor {blue}{Quadratic Functions And Graph}}{50}{lesson.6.2}%
+\contentsline {section}{\numberline {2.1}Functions $y = ax^2$}{50}{section.6.2.1}%
+\xpg@aux {}{khmer}
+\xpg@aux {}{english}
+\xpg@aux {}{khmer}
+\xpg@aux {}{english}
+\xpg@aux {}{khmer}
+\xpg@aux {}{english}
+\xpg@aux {}{khmer}
+\xpg@aux {}{english}
+\xpg@aux {}{khmer}
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\contentsline {section}{\textcolor {red}{\textbf {Lesson}} 3: \textcolor {blue}{Rational and Irrational Functions}}{51}{lesson.6.3}%
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\contentsline {chapter}{\numberline {7}Statistics}{52}{chapter.7}%
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\contentsline {chapter}{\numberline {8}Vectors in a Plane}{53}{chapter.8}%
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\contentsline {chapter}{\numberline {9}Geometric Transformations in a Plane}{54}{chapter.9}%
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\xpg@aux {}{english}
+\xpg@aux {}{english}

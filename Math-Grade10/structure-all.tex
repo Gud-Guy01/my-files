@@ -1,0 +1,583 @@
+% ██████╗  ██████╗  ██████╗ ██╗   ██╗███╗   ███╗███████╗███╗   ██╗████████╗
+% ██╔══██╗██╔═══██╗██╔═══██╗██║   ██║████╗ ████║██╔════╝████╗  ██║╚══██╔══╝
+% ██████╔╝██║   ██║██║   ██║██║   ██║██╔████╔██║█████╗  ██╔██╗ ██║   ██║
+% ██╔══██╗██║   ██║██║   ██║██║   ██║██║╚██╔╝██║██╔══╝  ██║╚██╗██║   ██║
+% ██║  ██║╚██████╔╝╚██████╔╝╚██████╔╝██║ ╚═╝ ██║███████╗██║ ╚████║   ██║
+% ╚═╝  ╚═╝ ╚═════╝  ╚═════╝  ╚═════╝ ╚═╝     ╚═╝╚══════╝╚═╝  ╚═══╝   ╚═╝
+% ███████╗████████╗██████╗ ██╗   ██╗ ██████╗████████╗██╗   ██╗██████╗ ███████╗
+% ██╔════╝╚══██╔══╝██╔══██╗██║   ██║██╔════╝╚══██╔══╝██║   ██║██╔══██╗██╔════╝
+% █████╗     ██║   ██████╔╝██║   ██║██║        ██║   ██║   ██║██████╔╝█████╗
+% ██╔══╝     ██║   ██╔══██╗██║   ██║██║        ██║   ██║   ██║██╔══██╗██╔══╝
+% ██║        ██║   ██║  ██║╚██████╔╝╚██████╗   ██║   ╚██████╔╝██║  ██║███████╗
+% ╚═╝        ╚═╝   ╚═╝  ╚═╝ ╚═════╝  ╚═════╝   ╚═╝    ╚═════╝ ╚═╝  ╚═╝╚══════╝
+
+% ==================== DOCUMENT STRUCTURE PREAMBLE ====================
+% This preamble is organized into labeled sections for clarity.
+% All original commands and settings are preserved exactly.
+%toc
+
+% %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% %toc    TABLE OF CONTENTS / SECTION 1: ESSENTIAL PACKAGES
+% %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\usepackage{fontspec}           % for system fonts
+\usepackage{geometry}            % for margins
+\usepackage{etoolbox}            % for patching commands
+\usepackage{setspace}            % for line spacing
+\usepackage{titlesec}            % for custom heading sizes
+\usepackage{hyperref}            % for hyperlinks and PDF
+\usepackage{bookmark}            % PDF bookmarks
+\usepackage{multicol}  % This provides the multicols environment
+\usepackage{tikz}  % You're using TikZ but I don't see it loaded
+\usetikzlibrary{external}
+\tikzexternalize[prefix=external-tikz/]
+% 
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% %lesson  SECTION 2: LANGUAGE & FONT SETUP
+% %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\usepackage{polyglossia}
+\setdefaultlanguage{english}
+\setotherlanguage{khmer}
+\newfontfamily\khmerfont
+[
+    Script=Khmer,                % Tells XeLaTeX this font is for Khmer script
+    Scale=MatchLowercase,        % Matches the Khmer font size to English lowercase size
+    UprightFont = *,             % Use the main (regular) font file for normal text
+    BoldFont = *,                % When \textbf is used, reuse the same regular font
+    ItalicFont = *,              % When \textit is used, reuse the same regular font
+    BoldItalicFont = *,          % When bold+italic is used, reuse the same regular font
+    SmallCapsFont = *            % Small caps → reuse normal to prevent warnings
+]{Khmer OS}                      % The exact name of the font installed in your system
+% Khmer OS, Noto Sans Khmer, Noto Serif Khmer
+
+% %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% %positioning   SECTION 3: PAGE GEOMETRY & POSITIONING
+% %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\usepackage{float}               % help in placing or positioning of image, tikzpicture.... [h],[ht],[H]...
+\usepackage{wrapfig}
+% Margins (commented out, kept for reference)
+% \geometry{
+%   top=2.54cm,
+%   bottom=2.54cm,
+%   left=2.54cm,
+%   right=2.54cm
+% }
+
+% %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% %math   SECTION 4: MATH PACKAGES & SETTINGS
+% %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\usepackage{amsmath, amssymb}
+\usepackage{mathtools}
+\usepackage{amsthm}
+% Equation numbering
+\numberwithin{equation}{chapter}
+\renewcommand{\theequation}{Eq.\thechapter.\arabic{equation}}
+
+% Math color (inline + display)
+\everymath{\color{blue}}
+\AtBeginEnvironment{align}{\color{blue}}
+\AtBeginEnvironment{align*}{\color{blue}}
+\AtBeginEnvironment{equation}{\color{blue}}
+\AtBeginEnvironment{equation*}{\color{blue}}
+\allowdisplaybreaks
+
+% Reduce vertical space around display math
+\AtBeginDocument{
+\setlength{\abovedisplayskip}{5pt}      % space above \[ \] or equation
+\setlength{\belowdisplayskip}{5pt}      % space below
+\setlength{\abovedisplayshortskip}{3pt} % if line is short
+\setlength{\belowdisplayshortskip}{3pt} % if line is short
+\setlength{\jot}{2pt}                   % between lines in align
+}
+
+% %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% %general   SECTION 5: GENERAL UTILITY PACKAGES
+% %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\usepackage{lipsum}              % For placeholder text
+\usepackage{xcolor}
+\usepackage{verbatim}            % or use listings if you want syntax highlighting
+\usepackage{csquotes}
+\usepackage{pdfpages}            % for including PDFs
+\usepackage{chngcntr}            % For counter manipulation
+
+% %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% %tcolorbox   SECTION 6: TCOLORBOX (FANCY BOXES)
+% %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\usepackage[most]{tcolorbox}
+\tcbuselibrary{breakable, theorems}
+
+% Spacing adjustments for tcolorbox (commented out, kept for reference)
+%\tcbset
+%{
+% before skip=8pt,
+% after skip=8pt,
+% top=8pt,
+% bottom=8pt,
+% boxsep=8pt,
+%}
+
+% ----- define colors (commented out, kept for reference) -----
+% \definecolor{myblue}{RGB}{50,100,150}
+% \definecolor{navy}{RGB}{0,51,102}
+% \definecolor{deepnavy}{RGB}{0,32,64}
+
+% %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% %table   SECTION 7: TABLES & ARRAYS
+% %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\usepackage{array, multirow}
+\usepackage[table]{xcolor}
+\usepackage{tabularx, tabulary, tabu, longtable}
+\setlength{\tabcolsep}{15pt}           % Gap before text starts
+\renewcommand{\arraystretch}{1.2}      % Cell height scaling
+\setlength{\arrayrulewidth}{0.01mm}    % Table border thickness
+\arrayrulecolor{blue}                  % Table border color
+\newcolumntype{s}{>{\columncolor{blue!10}}C}
+
+% %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% %figure   SECTION 8: FIGURES & CAPTIONS
+% %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\usepackage{graphicx}
+\usepackage{subcaption}         % for subfigures
+\usepackage{lastpage}            % for "Page X of Y"
+
+% Figure numbering to include chapter.lesson.section.figure
+\numberwithin{figure}{section}
+\renewcommand{\thefigure}{\thechapter.\arabic{lesson}.\arabic{section}.\arabic{figure}}
+
+% Table numbering (same scheme)
+\numberwithin{table}{section}
+\renewcommand{\thetable}{\thechapter.\arabic{lesson}.\arabic{section}.\arabic{table}}
+
+% %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% %toc   SECTION 9: TABLE OF CONTENTS (TOC) STYLE
+% %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\usepackage{tocloft}
+
+% Redefine List of Figures entries
+\renewcommand{\cftfigpresnum}{Figure }   % prefix "Figure "
+\renewcommand{\cftfigaftersnum}{}        % dot after number
+\setlength{\cftfignumwidth}{3cm}         % adjust space for number
+
+% Redefine List of Tables entries
+\renewcommand{\cfttabpresnum}{Table }    % prefix "Table "
+\renewcommand{\cfttabaftersnum}{}        % colon after number
+\setlength{\cfttabnumwidth}{3cm}         % adjust space for number
+
+% Chapter style in ToC
+\renewcommand{\cftchappresnum}{\fontsize{14}{14}\selectfont \textcolor{red}{CHAPTER} \ }
+\renewcommand{\cftchapaftersnum}{}
+\setlength{\cftchapnumwidth}{8em}        % width of "CHAPTER N :"
+
+% Ensure ToC numbers always in English font
+\renewcommand{\cftchapfont}{\normalfont\selectlanguage{english}}
+\renewcommand{\cftsecfont}{\normalfont\selectlanguage{english}}
+\renewcommand{\cftsubsecfont}{\normalfont\selectlanguage{english}}
+\renewcommand{\cftsubsubsecfont}{\normalfont\selectlanguage{english}}
+\renewcommand{\cftchappagefont}{\normalfont\selectlanguage{english}}
+\renewcommand{\cftsecpagefont}{\normalfont\selectlanguage{english}}
+\renewcommand{\cftsubsecpagefont}{\normalfont\selectlanguage{english}}
+\renewcommand{\cftsubsubsecpagefont}{\normalfont\selectlanguage{english}}
+
+% Allow multi-line TOC entries
+\renewcommand{\cftchapafterpnum}{\vskip3pt}
+\renewcommand{\cftsecafterpnum}{\vskip3pt}
+
+% Ensure ToC safe for bilingual document
+\AddToHook{cmd/tableofcontents/before}{%
+  \begingroup
+    \renewcommand\scshape{\normalfont}%
+    \selectlanguage{english}%
+}
+\AddToHook{cmd/tableofcontents/after}{%
+  \endgroup
+}
+
+% %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% %section   SECTION 10: SECTIONING COMMANDS & COUNTERS
+% %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% Enable numbering down to subsubsection
+\setcounter{secnumdepth}{6}
+\setcounter{tocdepth}{5}
+
+% ----- Chapter Formatting -----
+\titleformat{\chapter}[display]
+  {\normalfont}
+  {}
+  {0pt}
+  {\MyChapterFormat}
+
+\newcommand{\MyChapterFormat}{%
+  \raggedright
+  \fontsize{35}{35}\selectfont
+  \color{blue}{CHAPTER \thechapter }
+  \par\vspace{10pt}
+  \fontsize{70}{70}\selectfont
+}
+
+% ----- Section, Subsection, Subsubsection Formatting -----
+\titleformat{\section}
+  {\normalfont\fontsize{16}{20}\bfseries}{\thesection}{1em}{}
+\titleformat{\subsection}
+  {\normalfont\fontsize{14}{18}\bfseries}{\thesubsection}{1em}{}
+\titleformat{\subsubsection}
+  {\normalfont\fontsize{12}{16}\bfseries}{\thesubsubsection}{1em}{}
+\titleformat{\subsubsubsection}
+  {\normalfont\fontsize{10}{14}\bfseries}{\thesubsubsubsection}{1em}{}
+
+% ----- Spacing around headings -----
+\titlespacing{\section}{0pt}{8pt plus 2pt minus 2pt}{6pt plus 2pt minus 2pt}
+\titlespacing{\subsection}{0pt}{6pt plus 1pt minus 1pt}{4pt plus 1pt minus 1pt}
+\titlespacing{\subsubsection}{0pt}{4pt plus 1pt minus 1pt}{2pt plus 1pt minus 1pt}
+
+% %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% %lesson   SECTION 11: LESSON COUNTER AND COMMANDS
+% %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\newcounter{lesson}
+\makeatletter
+\@addtoreset{lesson}{chapter}   % Reset lesson every new chapter
+\makeatother
+
+% Make section depend on lesson
+\counterwithin{section}{lesson}
+\counterwithin{subsection}{section}
+\counterwithin{subsubsection}{subsection}
+
+% Redefine numbering format
+\renewcommand{\thesection}{\thelesson.\arabic{section}}
+\renewcommand{\thesubsection}{\thesection.\arabic{subsection}}
+\renewcommand{\thesubsubsection}{\thesubsection.\arabic{subsubsection}}
+
+% Define \lesson command with ToC entry
+
+\newcommand{\lesson}[1]{%
+  \refstepcounter{lesson}%
+  \section*{Lesson \thelesson : \textcolor{blue}{#1}}%
+  \addcontentsline{toc}{chapter}{%
+    \texorpdfstring{%
+      \protect\color{blue}{LESSON} \thelesson : #1%  % For printed TOC
+    }{%
+      LESSON \thelesson : #1%  % For PDF bookmarks (no color)
+    }%
+  }%
+}
+
+
+% Lesson title formatting (additional style)
+\titleformat{\lesson}[block]
+  {\large\bfseries\color{blue}}
+  {\thelesson}
+  {1em}
+  {\fboxsep=6pt\relax\fboxrule=0.8pt\relax\fbox} % box around the whole title
+\titlespacing*{\lesson}{0pt}{10pt}{10pt}
+
+% %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% %enum   SECTION 12: LISTS (ENUMERATE, ITEMIZE)
+% %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\usepackage{enumitem}
+\setlist{%
+    topsep=4pt,      % space above/below the list
+    itemsep=4pt,      % space between items
+    parsep=0pt,       % space between paragraphs inside item
+    partopsep=0pt     % extra space if list starts new paragraph
+}
+\setlist[enumerate,1]{label={\selectlanguage{english}\textcolor{red}{\arabic*}}., leftmargin=2em}
+\setlist[enumerate,2]{label={\selectlanguage{english}\alph*}), leftmargin=3em}
+\setlist[itemize]{label={\selectlanguage{english}\textcolor{red}{\textbullet}}, leftmargin=2em}
+
+% %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% %spacing   SECTION 13: LINE SPACING & PARAGRAPH SETTINGS
+% %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\onehalfspacing                    % 1.5 spacing
+% \doublespacing                    % Uncomment if you need 2.0 spacing
+\setlength{\parskip}{0pt}          % No extra space between paragraphs
+
+% %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% %header   SECTION 14: HEADERS AND FOOTERS (FANCYHDR)
+% %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\usepackage{fancyhdr}
+\setlength{\headheight}{25pt}      % Fix fancyhdr warning
+
+% Style for main content
+\fancypagestyle{maincontent}{
+    \fancyhf{} % clear all headers/footers
+    % Header
+    \fancyhead[RO,LE]{{\begingroup \selectlanguage{english}\scshape\rightmark \endgroup}}
+    \fancyhead[LO,RE]{{\begingroup \selectlanguage{english}\color{blue}\scshape\leftmark \endgroup}}
+    % Footer
+    \fancyfoot[C]{}
+    \fancyfoot[LO,RE]{{\begingroup \selectlanguage{english}\color{blue}{\textit{prepared by} | HENG Bunleab} \endgroup}}
+    \fancyfoot[RO,LE]{{\begingroup \selectlanguage{english}\color{blue}{Page | \thepage\ /\ \pageref{LastPage}} \endgroup}}
+    % Rules
+    \renewcommand{\headrulewidth}{0.4pt}
+    \renewcommand{\footrulewidth}{0.4pt}
+    \renewcommand{\headrule}{\color{blue}\hrule width\headwidth height\headrulewidth \vskip-0.4pt}
+    \renewcommand{\footrule}{\color{red}\hrule width\headwidth height\footrulewidth \vskip-0.4pt}
+}
+
+% Style for front matter (TOC, LoF, LoT)
+\fancypagestyle{frontlists}{
+    \fancyhf{}
+    \fancyhead[RO,LE]{{\begingroup \selectlanguage{english}\normalfont\scshape\rightmark \endgroup}}
+    \fancyfoot[C]{{\begingroup \selectlanguage{english}\color{blue}{\thepage} \endgroup}}
+    \renewcommand{\headrulewidth}{0.4pt}
+    \renewcommand{\footrulewidth}{0.4pt}
+    \renewcommand{\headrule}{\color{blue}\hrule width\headwidth height\headrulewidth \vskip-0.4pt}
+    \renewcommand{\footrule}{\color{red}\hrule width\headwidth height\footrulewidth \vskip-0.4pt}
+}
+
+% %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%toc
+% %hyperref   SECTION 15: HYPERREF SETUP
+% %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\hypersetup{
+  colorlinks=true,                % true: Use colored text instead of link boxes
+  urlcolor=blue,                   % Color for external links (web URLs)
+  allcolors=blue,                  % Set all link types to blue
+  linktoc=all,                     % Make TOC text and page numbers clickable
+  pdfstartview=FitH,               % Open PDF fitted to page width
+  bookmarksopen=true,              % Automatically expand bookmarks
+  unicode=true,
+  pdfencoding=auto,        % ← Add this
+  psdextra,                 % ← Add this
+  bookmarksnumbered=true,          % Show section numbers in bookmarks
+  pdftitle={Your Report Title},    % PDF title metadata
+  pdfauthor={Your Name},           % PDF author metadata
+  pdfsubject={Report},             % PDF subject metadata
+  pdfkeywords={Report, Example, LaTeX} % PDF keywords metadata
+}
+
+% %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% %tcolorbox   SECTION 16: CUSTOM TCOLORBOX ENVIRONMENTS
+% %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+% ----- Remark -----
+\newtcbtheorem[number within=subsubsection]{remark}{Remark}{
+  enhanced, colback=white, colframe=pink!50, coltitle=black,
+  boxrule=0.5pt, fonttitle=\bfseries, sharp corners, breakable,
+  separator sign={:}
+}{rem}
+\makeatletter
+\renewcommand{\thetcb@cnt@remark}{%
+  \ifnum\value{subsection}=0 \thesection.\arabic{tcb@cnt@remark}%
+  \else \ifnum\value{subsubsection}=0 \thesubsection.\arabic{tcb@cnt@remark}%
+  \else \thesubsubsection.\arabic{tcb@cnt@remark}% 
+  \fi\fi
+}
+\makeatother
+
+% ----- Assumption -----
+\newtcbtheorem[number within=subsubsection]{assume}{Assumption}{
+  enhanced, colback=white, colframe=pink!90, coltitle=black,
+  boxrule=0.5pt, fonttitle=\bfseries, sharp corners, breakable,
+  separator sign={:}
+}{assume}
+\makeatletter
+\renewcommand{\thetcb@cnt@assume}{%
+  \ifnum\value{subsection}=0 \thesection.\arabic{tcb@cnt@assume}%
+  \else \ifnum\value{subsubsection}=0 \thesubsection.\arabic{tcb@cnt@assume}%
+  \else \thesubsubsection.\arabic{tcb@cnt@assume}% 
+  \fi\fi
+}
+\makeatother
+
+% ----- Note -----
+\newtcbtheorem[number within=subsubsection]{note}{Note}{
+  enhanced, colback=white, colframe=pink!90, coltitle=black,
+  boxrule=0.5pt, fonttitle=\bfseries, sharp corners, breakable,
+  separator sign={:}
+}{note}
+\makeatletter
+\renewcommand{\thetcb@cnt@note}{%
+  \ifnum\value{subsection}=0 \thesection.\arabic{tcb@cnt@note}%
+  \else \ifnum\value{subsubsection}=0 \thesubsection.\arabic{tcb@cnt@note}%
+  \else \thesubsubsection.\arabic{tcb@cnt@note}% 
+  \fi\fi
+}
+\makeatother
+
+% ----- Rules -----
+\newtcbtheorem[number within=subsubsection]{rules}{Rules}{
+  enhanced, colback=white, colframe=pink!65, coltitle=black,
+  boxrule=0.5pt, fonttitle=\bfseries, sharp corners, breakable,
+  separator sign={:}
+}{rules}
+\makeatletter
+\renewcommand{\thetcb@cnt@rules}{%
+  \ifnum\value{subsection}=0 \thesection.\arabic{tcb@cnt@rules}%
+  \else \ifnum\value{subsubsection}=0 \thesubsection.\arabic{tcb@cnt@rules}%
+  \else \thesubsubsection.\arabic{tcb@cnt@rules}% 
+  \fi\fi
+}
+\makeatother
+
+% ----- Tip -----
+\newtcbtheorem[number within=subsubsection]{tip}{Tip}{
+  enhanced, colback=white, colframe=pink!60, coltitle=black,
+  boxrule=0.5pt, fonttitle=\bfseries, sharp corners, breakable,
+  separator sign={:}
+}{tip}
+\makeatletter
+\renewcommand{\thetcb@cnt@tip}{%
+  \ifnum\value{subsection}=0 \thesection.\arabic{tcb@cnt@tip}%
+  \else \ifnum\value{subsubsection}=0 \thesubsection.\arabic{tcb@cnt@tip}%
+  \else \thesubsubsection.\arabic{tcb@cnt@tip}% 
+  \fi\fi
+}
+\makeatother
+
+% ----- Example -----
+\newtcbtheorem[number within=subsubsection]{example}{{\selectlanguage{english}Example}}{
+  enhanced, colback=blue!5, colframe=blue!30, coltitle=black,
+  boxrule=0.5pt, fonttitle=\bfseries, sharp corners, breakable,
+  separator sign={:}
+}{exa}
+\makeatletter
+\renewcommand{\thetcb@cnt@example}{%
+  \ifnum\value{subsection}=0 \thesection.\arabic{tcb@cnt@example}%
+  \else \ifnum\value{subsubsection}=0 \thesubsection.\arabic{tcb@cnt@example}%
+  \else \thesubsubsection.\arabic{tcb@cnt@example}% 
+  \fi\fi
+}
+\makeatother
+
+% ----- Translation (non-theorem) -----
+\newtcolorbox{translate}{
+    colback=white, colframe=pink!50, coltitle=black,
+    fonttitle=\bfseries, title=Translation, enhanced, breakable
+}
+
+% ----- Objective (non-theorem) -----
+\newtcolorbox{objective}{
+    colback=white, colframe=pink!85, coltitle=black,
+    fonttitle=\bfseries, title=Objective, enhanced, breakable
+}
+
+% ----- Definition -----
+\newtcbtheorem[number within=subsubsection]{definition}{{\selectlanguage{english}Definition}}{
+  enhanced, colback=pink!15, colframe=pink!85, coltitle=black,
+  boxrule=0.5pt, fonttitle=\bfseries, sharp corners, breakable,
+  separator sign={:}
+}{def}
+\makeatletter
+\renewcommand{\thetcb@cnt@definition}{%
+  \ifnum\value{subsection}=0 \thesection.\arabic{tcb@cnt@definition}%
+  \else \ifnum\value{subsubsection}=0 \thesubsection.\arabic{tcb@cnt@definition}%
+  \else \thesubsubsection.\arabic{tcb@cnt@definition}% 
+  \fi\fi
+}
+\makeatother
+
+% ----- Formula -----
+\newtcbtheorem[number within=subsubsection]{formula}{{\selectlanguage{english}Formula}}{
+  colback=white, colframe=pink, coltitle=black,
+  boxrule=1pt, borderline={0.5pt}{-2pt}{black},
+  fonttitle=\bfseries, sharp corners, breakable
+}{for}
+\makeatletter
+\renewcommand{\thetcb@cnt@formula}{%
+  \ifnum\value{subsection}=0 \thesection.\arabic{tcb@cnt@formula}%
+  \else \ifnum\value{subsubsection}=0 \thesubsection.\arabic{tcb@cnt@formula}%
+  \else \thesubsubsection.\arabic{tcb@cnt@formula}% 
+  \fi\fi
+}
+\makeatother
+
+% ----- Properties -----
+\newtcbtheorem[number within=subsubsection]{property}{Properties}{
+  colback=white, colframe=pink!45, coltitle=black,
+  boxrule=1pt, borderline={0.5pt}{-2pt}{black},
+  fonttitle=\bfseries, sharp corners, breakable
+}{prop}
+\makeatletter
+\renewcommand{\thetcb@cnt@property}{%
+  \ifnum\value{subsection}=0 \thesection.\arabic{tcb@cnt@property}%
+  \else \ifnum\value{subsubsection}=0 \thesubsection.\arabic{tcb@cnt@property}%
+  \else \thesubsubsection.\arabic{tcb@cnt@property}% 
+  \fi\fi
+}
+\makeatother
+
+% ----- In General -----
+\newtcbtheorem[number within=subsubsection]{general}{{\selectlanguage{english} In General}}{
+  colback=yellow!10, colframe=yellow!60, coltitle=black,
+  boxrule=0pt, fonttitle=\bfseries, sharp corners, breakable
+}{gen}
+\makeatletter
+\renewcommand{\thetcb@cnt@general}{%
+  \ifnum\value{subsection}=0 \thesection.\arabic{tcb@cnt@general}%
+  \else \ifnum\value{subsubsection}=0 \thesubsection.\arabic{tcb@cnt@general}%
+  \else \thesubsubsection.\arabic{tcb@cnt@general}% 
+  \fi\fi
+}
+\makeatother
+
+% ----- Exercise -----
+\newtcbtheorem[number within=subsubsection]{exercise}{Exercise}{
+  colback=white, colframe=black!30, coltitle=black,
+  boxrule=0pt, borderline west={2pt}{0pt}{black},
+  fonttitle=\bfseries, breakable
+}{exe}
+\makeatletter
+\renewcommand{\thetcb@cnt@exercise}{%
+  \ifnum\value{subsection}=0 \thesection.\arabic{tcb@cnt@exercise}%
+  \else \ifnum\value{subsubsection}=0 \thesubsection.\arabic{tcb@cnt@exercise}%
+  \else \thesubsubsection.\arabic{tcb@cnt@exercise}% 
+  \fi\fi
+}
+\makeatother
+
+% ----- Solution -----
+\newtcbtheorem[number within=subsubsection]{solution}{{\selectlanguage{english}Solution}}{
+  colback=blue!5, colframe=blue!10, coltitle=black,
+  boxrule=0.4pt, fonttitle=\bfseries, sharp corners, breakable
+}{sol}
+\makeatletter
+\renewcommand{\thetcb@cnt@solution}{%
+  \ifnum\value{subsection}=0 \thesection.\arabic{tcb@cnt@solution}%
+  \else \ifnum\value{subsubsection}=0 \thesubsection.\arabic{tcb@cnt@solution}%
+  \else \thesubsubsection.\arabic{tcb@cnt@solution}% 
+  \fi\fi
+}
+\makeatother
+
+% ----- Important -----
+\newtcbtheorem[number within=subsubsection]{important}{Important}{
+  colback=white, colframe=pink, coltitle=black,
+  boxrule=0.4pt, fonttitle=\bfseries, sharp corners, breakable
+}{imp}
+\makeatletter
+\renewcommand{\thetcb@cnt@important}{%
+  \ifnum\value{subsection}=0 \thesection.\arabic{tcb@cnt@important}%
+  \else \ifnum\value{subsubsection}=0 \thesubsection.\arabic{tcb@cnt@important}%
+  \else \thesubsubsection.\arabic{tcb@cnt@important}% 
+  \fi\fi
+}
+\makeatother
+
+% %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% %misc   SECTION 17: MISCELLANEOUS COMMANDS
+% %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% Blank page command
+\newcommand{\blankpages}[1]{%
+    \foreach \i in {1,...,#1}{%
+        \newpage
+        \thispagestyle{empty}%
+        \null
+    }%
+}
+
+% %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% %metadata   SECTION 18: DOCUMENT METADATA
+% %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\author{\Large HENG Bunleab}
+\date{\today}
+
+% %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% %bibliography   SECTION 19: BIBLIOGRAPHY (COMMENTED OUT)
+% %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% \usepackage[
+%   backend=biber,
+%   style=numeric,
+%   language=english,
+%   autolang=none,
+%   bibencoding=utf8
+% ]{biblatex}

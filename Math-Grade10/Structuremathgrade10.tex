@@ -1,0 +1,879 @@
+% ---------- Packages ----------
+\usepackage{fontspec}    % for system fonts
+\usepackage{geometry}    % for margins
+\usepackage{etoolbox} % for patching commands
+\usepackage{setspace}    % for line spacing
+\usepackage{titlesec}    % for custom heading sizes
+\usepackage{hyperref}    % for hyperlinks and PDF 
+\usepackage{bookmark}
+%positioning -----  -Positioning -------
+\usepackage{float}  % help in placing or postitioning of image, tikzpicture.... [h],[ht],[H]...
+\usepackage[most]{tcolorbox} % fancy boxesmetadata
+\usepackage{verbatim} % or use listings if you want syntax highlighting
+\usepackage{tcolorbox}
+\usepackage{xcolor}
+\usepackage{multirow}
+\usepackage{multicol}
+\usepackage{wrapfig}
+\usepackage{graphicx}
+\usepackage{subcaption}  % for subfigures
+\usepackage{lastpage}
+\usepackage{polyglossia}
+\usepackage{amsthm}
+\usepackage{amsmath, amssymb}
+% \usepackage{newtxmath}
+\usepackage[most]{tcolorbox}
+\tcbuselibrary{breakable, theorems}
+\usepackage{csquotes}
+\usepackage{chngcntr}   % For counter manipulation
+\usepackage{tikz}
+
+% ---------- Font ----------
+%Essential packages
+\usepackage{amsmath, amssymb}
+\usepackage{mathtools}
+\usepackage{amsthm}
+\usepackage{enumitem}
+\usepackage{lipsum} % For placeholder text
+
+%language: khmerfont (to write sometime)
+
+\setdefaultlanguage{english}
+\setotherlanguage{khmer}
+\newfontfamily\khmerfont
+[
+    Script=Khmer,            % Tells XeLaTeX this font is for Khmer script
+    Scale=MatchLowercase,    % Matches the Khmer font size to English lowercase size
+    UprightFont = *,         % Use the main (regular) font file for normal text
+    BoldFont = *,            % When \textbf is used, reuse the same regular font
+    ItalicFont = *,          % When \textit is used, reuse the same regular font
+    BoldItalicFont = *,       % When bold+italic is used, reuse the same regular font
+    SmallCapsFont = *        % Small caps → reuse normal to prevent warnings
+]{Khmer OS}                  % The exact name of the font installed in your system
+
+% Khmer OS, ,Noto Sans Khmer,Noto Serif Khmer
+
+ 
+
+
+
+
+%--------------------------------------------%
+%spacing ------------------
+% Format: \titlespacing{<command>}{<left>}{<before>}{<after>}
+% <command> = \section, \subsection, \subsubsection
+% <left> = indentation (0pt for no indent)
+% <before> = vertical space before the heading
+% <after> = vertical space after the heading
+
+\titlespacing{\section}{0pt}{8pt plus 2pt minus 2pt}{6pt plus 2pt minus 2pt}
+\titlespacing{\subsection}{0pt}{6pt plus 1pt minus 1pt}{4pt plus 1pt minus 1pt}
+\titlespacing{\subsubsection}{0pt}{4pt plus 1pt minus 1pt}{2pt plus 1pt minus 1pt}
+%----------------------------------------------%
+
+%math.........
+% Equation Set upp
+\numberwithin{equation}{chapter}
+\renewcommand{\theequation}{Eq.\thechapter.\arabic{equation}}
+% ------------------------------
+% Math color (inline + display)
+% ------------------------------
+% \everymath{\color{blue}\displaystyle}
+
+
+\everymath{\color{blue}}
+\AtBeginEnvironment{align}{\color{blue}}
+\AtBeginEnvironment{align*}{\color{blue}}
+\AtBeginEnvironment{equation}{\color{blue}}
+\AtBeginEnvironment{equation*}{\color{blue}}
+% inline math
+% \makeatletter
+% \pretocmd{\mathdisplay@push}{\color{blue}}{}{} % display math safe patch
+% \makeatother
+% % \everymath{\displaystyle}
+\allowdisplaybreaks
+
+%spacing   Control spacing
+%tcolorbox spacing --------
+\setlength{\parskip}{0pt}
+%\tcbset
+%{
+%   before skip=8pt,
+%   after skip=8pt,
+%   top=8pt,
+%   bottom=8pt,
+%   boxsep=8pt,
+% }
+% ------------------------------
+% Compact lists
+% ------------------------------
+\setlist{%
+    topsep=4pt,      % space above/below the list
+    itemsep=4pt,     % space between items
+    parsep=0pt,      % space between paragraphs inside item
+    partopsep=0pt    % extra space if list starts new paragraph
+}
+
+% ------------------------------
+% Reduce vertical space around display math
+% ------------------------------
+\AtBeginDocument{
+\setlength{\abovedisplayskip}{5pt}  % space above \[ \] or equation
+\setlength{\belowdisplayskip}{5pt}  % space below
+\setlength{\abovedisplayshortskip}{3pt} % if line is short
+\setlength{\belowdisplayshortskip}{3pt} % if line is short
+\setlength{\jot}{4pt}  % between lines in align
+}
+\usepackage{tocloft}
+% ---------- Margins ----------
+% \geometry{
+%   top=2.54cm,
+%   bottom=2.54cm,
+%   left=2.54cm,
+%   right=2.54cm
+% }
+
+%table ...............
+\usepackage{array, multirow}
+\usepackage[table]{xcolor}
+\usepackage{tabularx, tabulary, tabu,
+longtable}
+\setlength{\tabcolsep}{15pt} %Gap before text Starts
+\renewcommand{\arraystretch}{1.2} %cel1 Height scaling
+\setlength{\arrayrulewidth}{0.01mm} %Tab1e Border Thickness
+\arrayrulecolor{blue} % Table Border Color
+\newcolumntype{s} {>{\columncolor {blue!10}}
+C}
+%header and footer ......
+\usepackage{fancyhdr}
+
+% ---------- Line Spacing ----------
+\onehalfspacing % 1.5 spacing
+% \doublespacing % Uncomment if you need 2.0 spacing
+%pdf ADD PDF 
+\usepackage{pdfpages}
+
+%lof: listoffigure ......
+
+% Redefine List of Figures entries
+\renewcommand{\cftfigpresnum}{Figure} % prefix "Figure "
+\renewcommand{\cftfigaftersnum}{}      % dot after number
+\setlength{\cftfignumwidth}{3cm}       % adjust space for number
+
+%lot Redefine List of Tables entries
+\renewcommand{\cfttabpresnum}{Table} % prefix "Table "
+\renewcommand{\cfttabaftersnum}{}   % colon after number
+\setlength{\cfttabnumwidth}{3cm}     % adjust space for number
+
+
+%header: Heading sizes ----------
+\titleformat{\section}
+  {\normalfont\fontsize{16}{20}\bfseries}{\thesection}{1em}{}
+\titleformat{\subsection}
+  {\normalfont\fontsize{14}{18}\bfseries}{\thesubsection}{1em}{}
+\titleformat{\subsubsection}
+  {\normalfont\fontsize{12}{16}\bfseries}{\thesubsubsection}{1em}{}
+\titleformat{\subsubsubsection}
+  {\normalfont\fontsize{10}{14}\bfseries}{\thesubsubsubsection}{1em}{}  
+
+%Enable numbering down to subsubsection
+\setcounter{secnumdepth}{2}  
+
+%chapter...............%
+\titleformat{\chapter}[hang]
+  {\normalfont\bfseries\Large}  % formatting of the title
+  {CHAPTER \thechapter}         % what comes before the title
+  {1em}                          % space between "Chapter 1:" and title
+  {}                             % code before title
+
+    
+
+
+%lesson: counter
+\newcounter{lesson}
+
+%Reset Lesson every new Chapter
+\makeatletter
+\@addtoreset{lesson}{chapter}
+\makeatother
+%counter numbering -----------
+%lesson: Make section depend on lesson
+\counterwithin{section}{lesson}
+\counterwithin{subsection}{section}
+\counterwithin{subsubsection}{subsection}
+
+% Redefine numbering format
+\renewcommand{\thesection}{\thelesson.\arabic{section}}
+\renewcommand{\thesubsection}{\thesection.\arabic{subsection}}
+\renewcommand{\thesubsubsection}{\thesubsection.\arabic{subsubsection}}
+
+%toc
+% ------------------------------
+%lesson Define a Lesson command with safe ToC entry and indentation
+% ------------------------------
+\newcommand{\lesson}[1]{%
+  \refstepcounter{lesson}%
+  \section*{Lesson \thelesson : \textcolor{blue}{#1}}%Toc of lesson 
+  \addcontentsline{toc}{chapter}{\color{blue}{LESSON} \thelesson  : #1}% \hspace{2.4em}
+}
+
+
+
+
+
+% ------------------------------------------------
+%toc TABLE OF CONTENTS STYLE
+% ------------------------------------------------
+% \renewcommand{\cftchappresnum}{\fontsize{14}{14}\selectfont CHAPTER \thechapter }   % adds "Chapter " before number
+% \renewcommand{\cftchapaftersnum}{}      % adds " : " after number
+% \setlength{\cftchapnumwidth}{1em}          % width of "Chapter N :7"
+
+
+% Ensure ToC safe for bilingual document
+\AddToHook{cmd/tableofcontents/before}
+{
+\begingroup
+  \renewcommand\scshape{\normalfont}%
+  \selectlanguage{english}%
+}
+\AddToHook{cmd/tableofcontents/after}{%
+\endgroup
+}
+
+%section: ===== Section,sub,subsub in ToC =====
+
+% \renewcommand{\cftsecpresnum}{\hspace*{3.85em}\ }
+% \renewcommand{\cftsecaftersnum}{ 
+% }
+% \renewcommand{\cftsubsecpresnum}{\hspace*{3.25em}\ }
+
+% \renewcommand{\cftsubsubsecpresnum}{\hspace*{3em}\ }
+
+% \setlength{\cftsecnumwidth}{5.85em}
+
+% %subsection ===== Subsection in ToC =====
+% \setlength{\cftsubsecnumwidth}{6.5em}
+
+% %subsubsection ===== Subsubsection in ToC =====
+% \setlength{\cftsubsubsecnumwidth}{6.5em}
+
+%toc  Ensure ToC numbers always in English font
+\renewcommand{\cftchapfont}{\normalfont\selectlanguage{english}}
+\renewcommand{\cftsecfont}{\normalfont\selectlanguage{english}}
+\renewcommand{\cftsubsecfont}{\normalfont\selectlanguage{english}}
+\renewcommand{\cftsubsubsecfont}{\normalfont\selectlanguage{english}}
+
+\renewcommand{\cftchappagefont}{\normalfont\selectlanguage{english}}
+\renewcommand{\cftsecpagefont}{\normalfont\selectlanguage{english}}
+\renewcommand{\cftsubsecpagefont}{\normalfont\selectlanguage{english}}
+\renewcommand{\cftsubsubsecpagefont}{\normalfont\selectlanguage{english}}
+
+
+%toc Allow multi-line TOC entries
+\renewcommand{\cftchapafterpnum}{\vskip3pt}
+\renewcommand{\cftsecafterpnum}{\vskip3pt}
+% \setlength{\cftbeforesecskip}{3pt}
+% \setlength{\cftsecnumwidth}{3em} % adjust if needed
+%coloring
+%-------- define color -----------%
+
+% \definecolor{myblue}{RGB}{50,100,150}
+% \definecolor{navy}{RGB}{0,51,102}
+% \definecolor{deepnavy}{RGB}{0,32,64}
+%numbering 
+
+%----- enumerate--------
+\setlist[enumerate,1]{label={\selectlanguage{english}\textcolor{red}{\arabic*}}., leftmargin=2em}
+\setlist[enumerate,2]{label={\selectlanguage{english}\alph*}), leftmargin=3em}
+\setlist[itemize]{label={\selectlanguage{english}\textcolor{red}{\textbullet}}, leftmargin=2em}
+%numbering level
+\setcounter{tocdepth}{5}     % controls which levels appear in the Table of Contents (0=part, 1=section, 2=subsection, ..., 5=subsubparagraph)
+\setcounter{secnumdepth}{5}  % controls which levels get numbered in the document (same numbering levels as above)
+
+
+%figure  Define figure numbering to include chapter.lesson.figure
+\numberwithin{figure}{section}
+\renewcommand{\thefigure}
+{
+\thechapter.\arabic{lesson}.\arabic{section}.\arabic{figure}
+}
+
+%table Same for tables
+\numberwithin{table}{section}
+\renewcommand{\thetable}
+{
+\thechapter.\arabic{lesson}.\arabic{section}.\arabic{table}
+}
+
+% to counter "Package fancyhdr Warning: \headheight is too small (21.0pt): Make it at least 24.64995pt, for example: \setlength{\headheight}{24.64995pt}. You might also make \topmargin smaller: \addtolength{\topmargin}{-3.64995pt}."
+\setlength{\headheight}{25pt}
+
+% ...................................%
+%blankpage ........blank page command ........%
+% ...................................%
+\newcommand{\blankpages}[1]
+{%
+    \foreach \i in {1,...,#1}
+    {%
+        \newpage
+        \thispagestyle{empty}%
+        \null
+    }%
+}
+
+%...................................%
+
+% %chapter: numbering for \chapter* ....................
+% \newcounter{specialchapter}
+
+%chapter: ===== Custom Chapter Style Command =====
+\newcommand{\MyChapterFormat}
+{%
+  \raggedright
+  \fontsize{35}{35}\selectfont
+  \color{blue}{CHAPTER \thechapter }
+  \par\vspace{10pt}
+  \fontsize{70}{70}\selectfont
+}
+
+%chapter: ===== Apply the Style to \chapter =====
+\titleformat{\chapter}[display]
+  {\normalfont}
+  {}
+  {0pt}
+  {\MyChapterFormat}
+% ------------------------------------------------
+%toc TABLE OF CONTENTS STYLE
+%chapter
+% ------------------------------------------------
+\renewcommand{\cftchappresnum}{\fontsize{14}{14}\selectfont \textcolor{red}{CHAPTER} \ }   % adds "Chapter " before number
+\renewcommand{\cftchapaftersnum}{}      % adds " : " after number
+\setlength{\cftchapnumwidth}{8em}          % width of "Chapter N :7.35"
+
+%lesson: -------------------- Section Style (Lesson) --------------------
+\titleformat{\lesson}[block]
+  {\large\bfseries\color{blue}}
+  {\thelesson}
+  {1em}
+  {\fboxsep=6pt\relax\fboxrule=0.8pt\relax\fbox}   % ← box around the whole title
+
+\titlespacing*{\lesson}{0pt}{10pt}{10pt}   % slightly more space after to balance
+
+  
+%hyperref ---------- Hyperref Setup ----------
+\hypersetup
+{
+  colorlinks=false,        %true: Use colored text instead of link boxes
+  urlcolor=blue,          % Color for external links (web URLs)
+  allcolors=blue,         % Set all link types to blue
+  linktoc=all,            % Make TOC text and page numbers clickable
+  pdfstartview=FitH,      % Open PDF fitted to page width
+  bookmarksopen=true,     % Automatically expand bookmarks
+  bookmarksnumbered=true, % Show section numbers in bookmarks
+  pdftitle={Your Report Title},     % PDF title metadata
+  pdfauthor={Your Name},            % PDF author metadata
+  pdfsubject={Report},              % PDF subject metadata
+  pdfkeywords={Report, Example, LaTeX} % PDF keywords metadata
+}
+%tcolorbox ====== tcolorbox examples: ready-made styles ======
+
+%remark: Ramark
+\newtcbtheorem[number within=subsubsection]{remark}{Remark}
+{
+  enhanced,
+  colback=white,
+  colframe=pink!50,
+  coltitle=black,
+  boxrule=0.5pt,
+  fonttitle=\bfseries,
+  sharp corners,
+  breakable,
+  separator sign={:}
+}{rem}
+% -------------------------------------------------
+% Smart numbering for tcolorbox Remark
+% Makes Remark number adapt to current level:
+% - If inside \section → 1.1.1
+% - If inside \subsection → 1.1.1.1
+% - If inside \subsubsection → 1.1.1.1.1
+% Avoids showing zero levels like 1.1.0.1
+% -------------------------------------------------
+\makeatletter
+\renewcommand{\thetcb@cnt@remark}{%
+  \ifnum\value{subsection}=0
+    \thesection.\arabic{tcb@cnt@remark}%
+  \else
+    \ifnum\value{subsubsection}=0
+      \thesubsection.\arabic{tcb@cnt@remark}%
+    \else
+      \thesubsubsection.\arabic{tcb@cnt@remark}%
+    \fi
+  \fi
+}
+\makeatother
+
+
+%assume: Assumption
+\newtcbtheorem[number within=subsubsection]{assume}{Assumption}
+{
+  enhanced,
+  colback=white,
+  colframe=pink!90,
+  coltitle=black,
+  boxrule=0.5pt,
+  fonttitle=\bfseries,
+  sharp corners,
+  breakable,
+  separator sign={:}
+}{assume}
+% Smart numbering for tcolorbox Assumption
+\makeatletter
+\renewcommand{\thetcb@cnt@assume}{%
+  \ifnum\value{subsection}=0
+    \thesection.\arabic{tcb@cnt@assume}%
+  \else
+    \ifnum\value{subsubsection}=0
+      \thesubsection.\arabic{tcb@cnt@assume}%
+    \else
+      \thesubsubsection.\arabic{tcb@cnt@assume}%
+    \fi
+  \fi
+}
+\makeatother
+
+%note
+\newtcbtheorem[number within=subsubsection]{note}{Note}
+{
+  enhanced,
+  colback=white,
+  colframe=pink!90,
+  coltitle=black,
+  boxrule=0.5pt,
+  fonttitle=\bfseries,
+  sharp corners,
+  breakable,
+  separator sign={:}
+}{note}
+% Smart numbering for tcolorbox note
+\makeatletter
+\renewcommand{\thetcb@cnt@note}{%
+  \ifnum\value{subsection}=0
+    \thesection.\arabic{tcb@cnt@note}%
+  \else
+    \ifnum\value{subsubsection}=0
+      \thesubsection.\arabic{tcb@cnt@note}%
+    \else
+      \thesubsubsection.\arabic{tcb@cnt@note}%
+    \fi
+  \fi
+}
+\makeatother
+
+% %rule
+\newtcbtheorem[number within=subsubsection]{rules}{Rules}
+{
+  enhanced,
+  colback=white,
+  colframe=pink!65,
+  coltitle=black,
+  boxrule=0.5pt,
+  fonttitle=\bfseries,
+  sharp corners,
+  breakable,
+  separator sign={:}
+}{rules}
+% Smart numbering for tcolorbox note
+\makeatletter
+\renewcommand{\thetcb@cnt@rules}{%
+  \ifnum\value{subsection}=0
+    \thesection.\arabic{tcb@cnt@rules}%
+  \else
+    \ifnum\value{subsubsection}=0
+      \thesubsection.\arabic{tcb@cnt@rules}%
+    \else
+      \thesubsubsection.\arabic{tcb@cnt@rules}%
+    \fi
+  \fi
+}
+\makeatother
+
+%tip: Tip
+\newtcbtheorem[number within=subsubsection]{tip}{Tip}
+{
+  enhanced,
+  colback=white,
+  colframe=pink!60,
+  coltitle=black,
+  boxrule=0.5pt,
+  fonttitle=\bfseries,
+  sharp corners,
+  breakable,
+  separator sign={:}
+}{tip}
+% Smart numbering for tcolorbox Tip
+\makeatletter
+\renewcommand{\thetcb@cnt@tip}{%
+  \ifnum\value{subsection}=0
+    \thesection.\arabic{tcb@cnt@tip}% Inside section
+  \else
+    \ifnum\value{subsubsection}=0
+      \thesubsection.\arabic{tcb@cnt@tip}% Inside subsection
+    \else
+      \thesubsubsection.\arabic{tcb@cnt@tip}% Inside subsubsection
+    \fi
+  \fi
+}
+\makeatother
+
+% Warning
+
+
+%example: Example
+\newtcbtheorem[number within=subsubsection]{example}{{\selectlanguage{english}Example}}
+{
+  enhanced,
+  colback=blue!5,
+  colframe=blue!30,
+  coltitle=black,
+  boxrule=0.5pt,
+  fonttitle=\bfseries,
+  sharp corners,
+  breakable,
+  separator sign={:}
+}{exa}
+% Smart numbering for tcolorbox Example
+\makeatletter
+\renewcommand{\thetcb@cnt@example}{%
+  \ifnum\value{subsection}=0
+    \thesection.\arabic{tcb@cnt@example}%
+  \else
+    \ifnum\value{subsubsection}=0
+      \thesubsection.\arabic{tcb@cnt@example}%
+    \else
+      \thesubsubsection.\arabic{tcb@cnt@example}%
+    \fi
+  \fi
+}
+\makeatother
+%translate: Translation
+\newtcolorbox{translate}{
+    colback=white, colframe=pink!50,
+    coltitle=black,
+    fonttitle=\bfseries, title=Translation, enhanced, breakable
+}
+%objective: Objective
+\newtcolorbox{objective}{
+    colback=white, colframe=pink!85,
+    coltitle=black,
+    fonttitle=\bfseries, title=Objective, enhanced, breakable
+}
+
+% ==================================
+% BASIC CLASSIC STYLE SETTINGS
+% ==================================
+% ==================================
+%definition: DEFINITION (Thin border, normal)
+% ==================================
+
+\newtcbtheorem[number within=subsubsection]{definition}{{\selectlanguage{english}Definition}}
+{
+  enhanced,
+  colback=pink!15,
+  colframe=pink!85,
+  coltitle=black,
+  boxrule=0.5pt,
+  fonttitle=\bfseries,
+  sharp corners,
+  breakable,
+  separator sign={:}
+}{def}
+% -----------how it work-----------
+% \begin{definition}{Title}{label}
+
+% \end{definition}
+% to called -> \ref{def:label}
+% Smart numbering for tcolorbox Definition
+\makeatletter
+\renewcommand{\thetcb@cnt@definition}{%
+  \ifnum\value{subsection}=0
+    \thesection.\arabic{tcb@cnt@definition}%
+  \else
+    \ifnum\value{subsubsection}=0
+      \thesubsection.\arabic{tcb@cnt@definition}%
+    \else
+      \thesubsubsection.\arabic{tcb@cnt@definition}%
+    \fi
+  \fi
+}
+\makeatother
+
+% ==================================
+%formula: FORMULA (Double border look)
+% ==================================
+\newtcbtheorem[number within=subsubsection]{formula}{{\selectlanguage{english}Formula}}
+{
+  colback=white,
+  colframe=pink,
+  coltitle=black,
+  boxrule=1pt,
+  borderline={0.5pt}{-2pt}{black},
+  fonttitle=\bfseries,
+  sharp corners,
+  breakable
+}{for}
+% Smart numbering for tcolorbox Formula
+\makeatletter
+\renewcommand{\thetcb@cnt@formula}{%
+  \ifnum\value{subsection}=0
+    \thesection.\arabic{tcb@cnt@formula}%
+  \else
+    \ifnum\value{subsubsection}=0
+      \thesubsection.\arabic{tcb@cnt@formula}%
+    \else
+      \thesubsubsection.\arabic{tcb@cnt@formula}%
+    \fi
+  \fi
+}
+\makeatother
+
+
+
+%properties 
+\newtcbtheorem[number within=subsubsection]{property}{Properties}
+{
+  colback=white,
+  colframe=pink!45,
+  coltitle=black,
+  boxrule=1pt,
+  borderline={0.5pt}{-2pt}{black},
+  fonttitle=\bfseries,
+  sharp corners,
+  breakable
+}{prop}
+% Smart numbering for tcolorbox Formula
+\makeatletter
+\renewcommand{\thetcb@cnt@property}
+{%
+  \ifnum\value{subsection}=0
+    \thesection.\arabic{tcb@cnt@property}%
+  \else
+    \ifnum\value{subsubsection}=0
+      \thesubsection.\arabic{tcb@cnt@property}%
+    \else
+      \thesubsubsection.\arabic{tcb@cnt@property}%
+    \fi
+  \fi
+}
+\makeatother
+% ==================================
+%general: IN GENERAL (Gray background, no border)
+% ==================================
+\newtcbtheorem[number within=subsubsection]{general}{{\selectlanguage{english} In General}}
+{
+  colback=yellow!10,
+  colframe=yellow!60,
+  coltitle=black,
+  boxrule=0pt,
+  fonttitle=\bfseries,
+  sharp corners,
+  breakable
+}{gen}
+% Smart numbering for tcolorbox In General
+\makeatletter
+\renewcommand{\thetcb@cnt@general}{%
+  \ifnum\value{subsection}=0
+    \thesection.\arabic{tcb@cnt@general}%
+  \else
+    \ifnum\value{subsubsection}=0
+      \thesubsection.\arabic{tcb@cnt@general}%
+    \else
+      \thesubsubsection.\arabic{tcb@cnt@general}%
+    \fi
+  \fi
+}
+\makeatother
+% ==================================
+%exercise: EXERCISE (Left vertical bar only)
+% ==================================
+\newtcbtheorem[number within=subsubsection]{exercise}{Exercise}
+{
+  colback=white,
+  colframe=black!30,
+  coltitle=black,
+  boxrule=0pt,
+  borderline west={2pt}{0pt}{black},
+  fonttitle=\bfseries,
+  breakable
+}{exe}
+% Smart numbering for tcolorbox Exercise
+\makeatletter
+\renewcommand{\thetcb@cnt@exercise}{%
+  \ifnum\value{subsection}=0
+    \thesection.\arabic{tcb@cnt@exercise}%
+  \else
+    \ifnum\value{subsubsection}=0
+      \thesubsection.\arabic{tcb@cnt@exercise}%
+    \else
+      \thesubsubsection.\arabic{tcb@cnt@exercise}%
+    \fi
+  \fi
+}
+\makeatother
+% ==================================
+%solution: SOLUTION (Light gray + small title)
+% ==================================
+\newtcbtheorem[number within=subsubsection]{solution}{{\selectlanguage{english}Solution}}
+{
+  colback=blue!5,
+  colframe=blue!10,
+  coltitle=black,
+  boxrule=0.4pt,
+  fonttitle=\bfseries,
+  sharp corners,
+  breakable
+}{sol}
+% Smart numbering for tcolorbox Solution
+\makeatletter
+\renewcommand{\thetcb@cnt@solution}{%
+  \ifnum\value{subsection}=0
+    \thesection.\arabic{tcb@cnt@solution}%
+  \else
+    \ifnum\value{subsubsection}=0
+      \thesubsection.\arabic{tcb@cnt@solution}%
+    \else
+      \thesubsubsection.\arabic{tcb@cnt@solution}%
+    \fi
+  \fi
+}
+\makeatother
+% ==================================
+%important: Important
+% ==================================
+\newtcbtheorem[number within=subsubsection]{important}{Important}
+{
+  colback=white,
+  colframe=pink,
+  coltitle=black,
+  boxrule=0.4pt,
+  fonttitle=\bfseries,
+  sharp corners,
+  breakable
+}
+{imp}
+% Smart numbering for tcolorbox important
+\makeatletter
+\renewcommand{\thetcb@cnt@important}{%
+  \ifnum\value{subsection}=0
+    \thesection.\arabic{tcb@cnt@important}%
+  \else
+    \ifnum\value{subsubsection}=0
+      \thesubsection.\arabic{tcb@cnt@important}%
+    \else
+      \thesubsubsection.\arabic{tcb@cnt@important}%
+    \fi
+  \fi
+}
+\makeatother
+
+
+%reference----- references -------%
+% 
+
+% Bibliography setup
+
+
+% \usepackage[
+%     backend=biber,
+%     style=numeric,
+%     language=english,
+%     autolang=none,
+%     bibencoding=utf8
+% ]{biblatex}
+
+% ==================== OTHER USEFUL PACKAGES ====================
+
+
+
+%---------------------------------------------%
+%---------------------------------------------%
+\author{\Large HENG Bunleab}
+\date{\today}
+
+%-------------------------------%
+
+%-------------------------------%
+%main Main content header/footer
+%-------------------------------%
+% Header font (Unicode-safe)
+
+\fancypagestyle{maincontent}
+{
+    \fancyhf{} % clear all headers/footers
+
+    % ---------- HEADER ----------
+    \fancyhead[RO,LE]
+    {
+    {\begingroup
+    \selectlanguage{english}\scshape\rightmark
+    \endgroup}
+    }
+    \fancyhead[LO,RE]
+    {
+    {\begingroup
+    \selectlanguage{english}\color{blue}\scshape\leftmark
+    \endgroup}
+    }
+
+    
+    % \fancyhead[RO,LE]{\normalfont\scshape\rightmark} % Section number + title
+    % \fancyhead[LO,RE]{\color{blue}\normalfont\scshape\leftmark} % Chapter N only
+
+    % ---------- FOOTER ----------
+    \fancyfoot[C]{}  
+    \fancyfoot[LO,RE]
+    {
+    {\begingroup 
+    \selectlanguage{english}\color{blue}{\textit{prepared by} | HENG Bunleab}
+    \endgroup}}
+    \fancyfoot[RO,LE]
+    {
+    {\begingroup 
+    \selectlanguage{english}\color{blue}{Page | \thepage\ /\ \pageref{LastPage}}
+    \endgroup}
+    }
+    % \fancyfoot[C]{}  
+    % \fancyfoot[LO,RE]{\color{blue}{\textit{prepared by} | HENG Bunleab}}
+    % \fancyfoot[RO,LE]{\color{blue}{Page | \thepage\ /\ \pageref{LastPage}}}
+
+    % ---------- RULES ----------
+    \renewcommand{\headrulewidth}{0.4pt}
+    \renewcommand{\footrulewidth}{0.4pt}
+    \renewcommand{\headrule}{\color{blue}\hrule width\headwidth height\headrulewidth \vskip-0.4pt}
+    \renewcommand{\footrule}{\color{red}\hrule width\headwidth height\footrulewidth \vskip-0.4pt}
+}
+
+%------------------------%
+%toc TOC / LoF / LoT header/footer
+%------------------------%
+\fancypagestyle{frontlists}
+{
+    \fancyhf{}
+    \fancyhead[RO,LE]
+    {
+    {\begingroup \selectlanguage{english}\normalfont\scshape\rightmark 
+    \endgroup}
+    } % Header text
+    \fancyfoot[C]
+    {
+    {\begingroup 
+    \selectlanguage{english}\color{blue}{\thepage} 
+    \endgroup}
+    }  % Page number
+    \renewcommand{\headrulewidth}{0.4pt}
+    \renewcommand{\footrulewidth}{0.4pt}
+    % Set the color
+    \renewcommand{\headrule}{\color{blue}\hrule width\headwidth height\headrulewidth \vskip-0.4pt}
+    \renewcommand{\footrule}{\color{red}\hrule width\headwidth height\footrulewidth \vskip-0.4pt}
+}
+
+

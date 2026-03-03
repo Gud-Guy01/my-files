@@ -1,0 +1,203 @@
+% lesson 1
+\lesson{\textcolor{blue}{Logic}}
+\section{Propositions}
+\begin{definition}{Proposition}{proposition}
+A proposition is a statement that is either True (1) or False (2), but cannot be both at the same time.
+\end{definition}
+\begin{translate}
+{\khmerfont សំណើរគឺជាអំណេះអំណាងទាំងឡាយណាដែលគេអាចសម្រេចថាពិត ឬមិនពិត។}
+\end{translate}
+\begin{example}{}{proposition1}
+\begin{table}[H]
+\centering
+\begin{tabular}{ccc}
+\hline
+Sentence & Proposition ? & Truth Value \\ \hline
+$4$ is even & Yes & True \\
+$5 > 9$ & Yes & False \\
+Close the window & No &  $-$ \\ \hline
+\end{tabular}
+\caption{Example of Proposition}
+\end{table}
+\end{example}
+\section{Logical Connectives}
+\subsection{Connective AND ({$\land$)}}
+\noindent True only if both statements are true.
+\begin{table}[H]
+\centering
+\begin{tabular}{ccc}
+\hline
+$P$ & $Q$ & $P$ $\land $ $Q$ \\ \hline
+1 & 1 & 1 \\
+1 & 0 & 0 \\
+0 & 1 & 0 \\
+0 & 0 & 0 \\ \hline
+\end{tabular}
+\caption{Truth Table of Connective AND ($\land $)}
+\label{tab:truthtableofconnectiveAND}
+\end{table}
+\subsection{Connective OR ({$\lor$)}}
+\noindent True if at least one statement is true.
+\begin{table}[H]
+\centering
+\begin{tabular}{ccc}
+\hline
+$P$ & $Q$ &$ P \lor Q$ \\ \hline
+1 & 1 & 1 \\
+1 & 0 & 1 \\
+0 & 1 & 1 \\
+0 & 0 & 0 \\ \hline
+\end{tabular}
+\caption{Truth Table of Connective OR ($\lor$ )}
+\label{tab:truthtableofconnectiveOR}
+\end{table}
+
+\subsection{Connective NOT ({$\bar{}$})}
+This simply flips the truth value
+\begin{table}[H]
+\centering
+\begin{tabular}{cc}
+\hline
+$P$ & $\overline{P}$ \\
+\hline
+1 & 0 \\
+0 & 1 \\ \hline
+\end{tabular}
+\caption{Truth table of Connective NOT {( $\bar{}$ )}}
+\label{tab:flipsvalueofconnectiveNOT}
+\end{table}
+\subsection{Connective Implication ({$\implies$)}}
+\noindent ($P \implies Q$) : If $P$ then $Q$ . \newline
+False only when : $P$ is true and $Q$ is False.
+\begin{table}[H]
+\centering
+\begin{tabular}{ccc}
+\hline
+$P$ & $Q$ & $P \implies Q$ \\ \hline
+1 & 1 & 1 \\
+1 & 0 & 0 \\
+0 & 1 & 1 \\
+0 & 0 & 1 \\ \hline
+\end{tabular}
+\caption{Connective Implication ($\implies$)}
+\label{tab:connectiveimplication}
+\end{table}
+\begin{remark}{}{connectiveimplication1}
+{\khmerfont សំណើ} $P$ $\implies$ $Q$ {\khmerfont ហៅថាសំណើច្រាសនៃសំណើ} $Q$ $\implies$ $P$. \\
+{\khmerfont សំណើ} $\overline{Q}$ $\implies$ $\overline{P}$ {\khmerfont ហៅថាសំណើផ្ទុយពីសម្មតិកម្មនៃសំណើ} $\overline{P}$ $\implies$ $\overline{Q}$
+\end{remark}
+\begin{assume}{}{connectiveimplication1}
+Propositions $P \implies Q$ and $\overline{Q} \implies \overline{P}$. has the same truth value.
+\end{assume}
+\subsection{Connective Equivalence ({$\iff$})}
+\noindent ($P \iff Q$) : $P$ if and only if $Q$. \newline
+True when both have same truth value.
+\begin{table}
+\centering
+\begin{tabular}{ccc}
+\hline
+$P$ & $Q$ & $P \iff Q$ \\ \hline
+1 & 1 & 1 \\
+1 & 0 & 0 \\
+0 & 1 & 0 \\
+0 & 0 & 1 \\ \hline
+\end{tabular}
+\caption{Connective Equivalence ($\iff$)}
+\label{tab:connectiveequivalence}
+\end{table}
+
+\section{Types of Mathematical Proofs}
+\subsection{Direct Proof}
+\noindent You start with a known fact (hypothesis) and use logical steps to reach the conclusion.
+\begin{example}{}{}
+Prove that if $n$ is even, then $n^2$ is even.
+\begin{proof}
+If $n$ is even $\rightarrow n = 2k$.
+Then, $n^2 = (2k)^2 = 4k^2 = 2(2k^2)$ \\
+Therefore, $n^2$ is even.
+\end{proof}
+\end{example}
+\subsection{Proof by Contrapositive}
+\begin{translate}
+{\khmerfont សម្រាយបញ្ជាក់តាមសំណើរផ្ទុយពីសម្មតិកម្ម}
+\end{translate}
+\noindent Assume the statement is false and reach a contradiction. \\
+Instead of proving $P$ $\implies$ $Q$, we prove its logical equivalent : $\overline{Q} \implies \overline{P}$.
+\begin{itemize}
+    \item Logic : \enquote{If I am in Phnom Penh, I am in Cambodia} is the same as saying \enquote{If I am not in Cambodia, then I am definitely not in Phnom Penh.}
+\end{itemize}
+\begin{tip}{How to Proof by Contrapositive}{proofbycontrapositive}
+Suppose we want to prove $P \implies Q$.
+\begin{itemize}
+    \item Step 1 : define proposition $P$ and $Q$ correctly.
+    \item Step 2 : define proposition $\overline{P}$ and $\overline{Q}$.
+    \item Step 3 : Then start proving from $\overline{Q}$ to get $\overline{P}$. ($\overline{Q} \implies \overline{P}$)
+\end{itemize}
+Then we can assume the truth value of $P \implies Q$ by using Assumption \ref{assume:connectiveimplication1}.
+\end{tip}
+\subsection{Proof by Contradiction}
+\begin{translate}
+{\khmerfont សម្រាយបញ្ជាក់តាមសំណើរផ្ទុយពីការពិត}
+\end{translate}
+\noindent You assume the statement you want to prove is False, then show that this assumption leads to an impossible or "broken" result (a contradiction).
+\begin{tip}{How to Proof by Contradiction}{proofbycontradiction1}
+\begin{itemize}
+    \item Step 1 : Let $p$ be the proposition we want to proof
+    \item Step 2 : define $\overline{p}$
+    \item Step 3 : Then suppose $\overline{p}$ is True. And start proving to meet contradiction ($\overline{p}$ is False).
+\end{itemize}
+Therefore, $p$ is True.
+\end{tip}
+\begin{example}{}{}
+Prove $\sqrt{2}$ is irrational ({\khmerfont អសនិទាន}).
+\begin{proof}
+Assume $\sqrt{2}$ is rational. \\
+Then $\sqrt{2} = \dfrac{a}{b}, \quad $where $ GCD(a,b) = 1$ \\
+Then \[2 = \dfrac{a^2}{b^2} \Rightarrow a^2 = 2b^2 \quad (*)\]
+So, $a^2$ is even then $a$ is also even. \\
+Let $a= 2k$.then substitute into $(*)$.
+\begin{align*}
+(2k)^2 = 2b^2 \Rightarrow b^2 = \dfrac{(2k)^2}{2} = 2k^2
+\end{align*}
+So, $b^2$ is even then $b$ is also even. \\
+Now both $a$ and $b$ are even, then \[GCD(a,b) \geq 2 \neq 1.\] \\
+Thus, this is a contradiction. but why ?
+\begin{itemize}
+    \item We assumed from the start that $GCD(a,b) = 1$.
+    \item But our deduction show that $GCD(a,b) \neq 1$ if $\sqrt{2}$ is rational.
+    \item Contradiction: The same fraction cannot simultaneously have $GCD =1$ and $GDC \neq 1$.
+\end{itemize}
+Therefore, this proved that $\sqrt{2}$ is irrational.
+\end{proof}
+\end{example}
+\begin{note}{}{}
+When we say $GCD(a,b) = 1$, it means:
+\begin{itemize}
+    \item $GCD$ stands for Greatest Common Divisor, which is the largest number that divides both $a$ and $b$ without leaving a remainder.
+    \item So if $GCD(a,b) = 1$, the only positive integer that divides both $a$ and $b$ is $1$.
+\end{itemize}
+\end{note}
+\subsection{Proof by Counterexample}
+\begin{translate}
+    \khmerfont សម្រាយបញ្ជាក់តាមឧទាហរណ៍ផ្ទុញ
+\end{translate}
+\noindent This is used to prove a statement is False. You only need to find one single case where the rule doesn't work.
+\begin{example}{}{}
+Statement: \enquote{All prime ({\khmerfont ចំនួនបឋម}) numbers are odd.}
+\begin{proof}
+The number $2$ is prime but even. Therefore, the statement is false.
+\end{proof}
+\end{example}
+\subsection{Proof of Biconditional Statement}
+\begin{translate}
+    {\khmerfont សម្រាយបញ្ជាក់តាម ទ្វេលក្ខណ្ឌ}
+\end{translate}
+\noindent A Biconditional Proof is used to prove a statement connected by the words \enquote{If and only if} (represented by the symbol $\iff$ )
+\begin{tip}{How to Proof of Biconditional}{proofofbiconditional}
+To prove \[P \iff Q\]
+You must prove two directions:
+\begin{enumerate}
+    \item Prove $P \implies Q$
+    \item Prove $Q \implies P$
+\end{enumerate}
+\end{tip}

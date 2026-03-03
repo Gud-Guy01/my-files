@@ -1,0 +1,84 @@
+% lesson 2
+\lesson{\textcolor{blue}{Quadratic Functions And Graph}}
+\section{Functions $y = ax^2$}
+\begin{khmer}
+\indentsec អនុគមន៍ដឺក្រេទី $2$ មានមួយអថេរគឺជាអនុគមន៍ ដែលដឺក្រេនៃអថេរស្មើនឹង $2$ ។
+\end{khmer}
+\begin{multicols}{2}
+\begin{khmer}
+\noindent {\english Example:} សង់ក្រាបតាងអនុគមន៍ $ y = x^2 $ ។ \\[2mm]
+ក្រាបតាងអនុគមន៍ $ y = x^2$ កាត់តាមចំណុចខាងក្រោម ៖
+\begin{table}[H]
+\centering
+\begin{tabular}{|r|c|}
+\hline
+$x$ & $y$ \\ \hline
+$-2$ & $4$ \\
+$-1$ & $1$ \\
+$0$ & $0$ \\
+$1$ & $1$ \\
+$2$ & $4$ \\ \hline
+\end{tabular}
+\end{table}
+\end{khmer}
+
+\columnbreak
+\begin{khmer}
+ដៅចំណុចទាំងនេះរួចភ្ជាប់ គេបានក្រាបដូចរូបខាងក្រោម ។
+\end{khmer}
+\begin{center}
+\begin{tikzpicture}[scale=.8]
+\begin{axis}[
+    ymin=-2 , ymax=6,
+    axis lines = middle,
+    xlabel = $x$,
+    ylabel = $y$,
+    domain=-3:3,
+    samples=100,
+    grid=both,                 % <- add grid
+    minor tick num=1,          % adds one minor grid between major
+ ]
+\addplot[red, thick] {x^2};
+% Add point
+\addplot[
+    only marks,
+    mark=*,
+] coordinates {(1,1)(-1,1)(2,4)(-2,4)(0,0)};
+
+\end{axis}
+\end{tikzpicture} \\[2mm]
+\begin{khmer}
+ក្រាបនៃអនុគមន៍ខាងលើហៅថា \textcolor{blue}{ប៉ារ៉ាបូល}
+\end{khmer}
+\end{center}
+\end{multicols}
+\begin{general}{}{6.1.1.1}
+For $a > 0$ parabola $y = ax^2$ is Hogging. \\[2mm]
+For $a<0$ parabola $y = ax^2$ is Sagging.
+\end{general}
+\noindent Example: Graph of $ y = \dfrac{1}{2} x^2$ And $ y = 2x^2$. \\[2mm]
+\begin{center}
+\begin{tikzpicture}
+\begin{axis}[
+    width=12cm, height=8cm,       % nicer fixed size
+    axis lines=middle,
+    xlabel={$x$}, ylabel={$y$},
+    xmin=-10, xmax=10,
+    ymin=-5, ymax=10,
+    samples=200,                   % smoother curves
+    grid=both,
+    major grid style={line width=0.3pt, draw=gray!70},
+    minor grid style={line width=0.1pt, draw=gray!30},
+    minor tick num=1,
+    legend style={font=\small, at={(0.98,0.98)}, anchor=north east, fill=white, draw=black},
+]
+% first curve
+\addplot[red, thick] {0.5*x^2};
+\addlegendentry{$y=\frac{1}{2}x^2$}
+
+% second curve
+\addplot[blue, thick] {2*(x^2)};
+\addlegendentry{$y=2x^2$}
+\end{axis}
+\end{tikzpicture}
+\end{center}

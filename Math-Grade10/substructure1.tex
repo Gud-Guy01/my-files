@@ -1,0 +1,83 @@
+% % ==================== FRONT MATTER ====================
+
+\pagestyle{plain} % Default for title page
+% Title page
+\begin{titlepage}
+    \centering
+    \vspace*{\fill}
+    {\fontsize{100}{100}\bfseries\color{blue} MATH GRADE 10\par}
+    \vspace*{\fill}
+\end{titlepage}
+\clearpage
+
+\blankpages{1} % optional blank page
+
+\newgeometry{
+  inner=4cm,
+  outer=2.5cm,
+  top=2.5cm,
+  bottom=2.5cm
+} 
+\pagenumbering{roman}
+\setcounter{page}{1}
+
+% ------------------------
+% FULL OR DRAFT TOC
+% 
+%------------------------%
+%toc Table of Contents
+%------------------------%
+\markboth{Contents}{Contents}       % Set header text
+\tableofcontents
+\thispagestyle{frontlists}          % Force header on first page
+\clearpage
+
+%------------------------%
+%lof List of Figures
+%------------------------%
+\markboth{List of Figures}{List of Figures}
+\listoffigures
+\thispagestyle{frontlists}          % Force header on first page
+\clearpage
+
+%------------------------%
+%lot List of Tables
+%------------------------%
+\markboth{List of Tables}{List of Tables}
+\listoftables
+\thispagestyle{frontlists}          % Force header on first page
+\clearpage
+\blankpages{2}
+\clearpage
+\pagestyle{maincontent}
+\pagenumbering{arabic}
+\setcounter{page}{1}
+% VERY IMPORTANT – activate minitoc system here (only once!)
+% Optional: create empty .mtc files on first run to avoid warnings
+
+% ... rest of your substructure.tex (marks, chapter redefinitions, etc.)
+%------------------------%
+% Main content
+%------------------------%
+
+     % Use main content headers
+% ------------------------------------------------
+%header: VERY IMPORTANT
+% Make chapter pages use maincontent style
+% ------------------------------------------------
+\makeatletter
+\let\ps@plain\ps@maincontent
+\makeatother
+\renewcommand{\chaptermark}[1]{\markboth{Chapter \thechapter}{#1}}
+% \renewcommand{\subsectionmark}[1]{\markright{\thesubsection\quad #1}}
+\renewcommand{\sectionmark}[1]{\markright{\thesection\quad #1}}
+
+
+%starttext...... Start texing.....
+\clearpage
+\newgeometry{
+  inner=4cm,
+  outer=2.5cm,
+  top=2.5cm,
+  bottom=2.5cm
+}

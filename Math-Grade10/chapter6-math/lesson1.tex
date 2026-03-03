@@ -1,0 +1,189 @@
+% lesson 1
+\lesson{\textcolor{blue}{Functions and Graphs}}
+\section{Notation of Functions}
+\begin{definition}{}{notationoffunction1}
+\begin{khmer}
+$A$ និង $B$ ជាសំណុំមិនទទេ។ បើទំនាក់ទំនង $f$ ពីសំណុំ $A$ ទៅសំណុំ $B$ ភ្ជាប់ធាតុនីមួយៗនៃសំណុំ $A$ ទៅនឹងធាតុតែមួយគត់នៃសំណុំ $B$ នោះទំនាក់ទំនង $f$ ហៅថា អនុគមន៍ពីសំណុំ $A$ ទៅសំណុំ $B$ ។
+\end{khmer}
+\end{definition}
+\begin{khmer}
+\noindent {\english \textbf{Example}}:​ ធាតុ $x$ នៃសំណុំ $A = \{1,2,3,4\}$ ទាក់ទងនឹងធាតុ $y$ នៃសំណុំ $B = \{1,4,9,16 \} $តាមទំនក់ទំនង \enquote{មានការេស្មើនឹង}​ គឺ \enquote{$y = x^2$} ដូចក្នុងដ្យាក្រាមព្រួញខាងក្រោម​៖
+
+\begin{center}
+\tikzset{every picture/.style={line width=0.75pt}} %set default line width to 0.75pt
+
+\begin{tikzpicture}[x=0.75pt,y=0.75pt,yscale=-1,xscale=1]
+%uncomment if require: \path (0,300); %set diagram left start at 0, and has height of 300
+
+%Shape: Ellipse [id:dp311659497927925]
+\draw   (76.91,112.86) .. controls (76.91,75.72) and (89.49,45.61) .. (105,45.61) .. controls (120.51,45.61) and (133.09,75.72) .. (133.09,112.86) .. controls (133.09,150) and (120.51,180.11) .. (105,180.11) .. controls (89.49,180.11) and (76.91,150) .. (76.91,112.86) -- cycle ;
+%Shape: Ellipse [id:dp9397303403584354]
+\draw   (221.41,112.86) .. controls (221.41,75.72) and (233.99,45.61) .. (249.5,45.61) .. controls (265.01,45.61) and (277.59,75.72) .. (277.59,112.86) .. controls (277.59,150) and (265.01,180.11) .. (249.5,180.11) .. controls (233.99,180.11) and (221.41,150) .. (221.41,112.86) -- cycle ;
+%Straight Lines [id:da5476218987353659]
+\draw    (110.91,69.32) -- (240.09,68.62) ;
+\draw [shift={(242.09,68.61)}, rotate = 179.69] [color={rgb, 255:red, 0; green, 0; blue, 0 }  ][line width=0.75]    (10.93,-3.29) .. controls (6.95,-1.4) and (3.31,-0.3) .. (0,0) .. controls (3.31,0.3) and (6.95,1.4) .. (10.93,3.29)   ;
+%Straight Lines [id:da004298628895240242]
+\draw    (111.41,95.32) -- (240.59,94.62) ;
+\draw [shift={(242.59,94.61)}, rotate = 179.69] [color={rgb, 255:red, 0; green, 0; blue, 0 }  ][line width=0.75]    (10.93,-3.29) .. controls (6.95,-1.4) and (3.31,-0.3) .. (0,0) .. controls (3.31,0.3) and (6.95,1.4) .. (10.93,3.29)   ;
+%Straight Lines [id:da5055836317570931]
+\draw    (110.91,123.32) -- (240.09,122.62) ;
+\draw [shift={(242.09,122.61)}, rotate = 179.69] [color={rgb, 255:red, 0; green, 0; blue, 0 }  ][line width=0.75]    (10.93,-3.29) .. controls (6.95,-1.4) and (3.31,-0.3) .. (0,0) .. controls (3.31,0.3) and (6.95,1.4) .. (10.93,3.29)   ;
+%Straight Lines [id:da7259084837672518]
+\draw    (111.41,154.82) -- (240.59,154.12) ;
+\draw [shift={(242.59,154.11)}, rotate = 179.69] [color={rgb, 255:red, 0; green, 0; blue, 0 }  ][line width=0.75]    (10.93,-3.29) .. controls (6.95,-1.4) and (3.31,-0.3) .. (0,0) .. controls (3.31,0.3) and (6.95,1.4) .. (10.93,3.29)   ;
+
+% Text Node
+\draw (98.41,58.22) node [anchor=north west][inner sep=0.75pt]    {$1$};
+% Text Node
+\draw (98.91,84.72) node [anchor=north west][inner sep=0.75pt]    {$2$};
+% Text Node
+\draw (99.91,113.72) node [anchor=north west][inner sep=0.75pt]    {$3$};
+% Text Node
+\draw (99.41,144.22) node [anchor=north west][inner sep=0.75pt]    {$4$};
+% Text Node
+\draw (242.91,59.22) node [anchor=north west][inner sep=0.75pt]    {$1$};
+% Text Node
+\draw (243.41,85.72) node [anchor=north west][inner sep=0.75pt]    {$4$};
+% Text Node
+\draw (244.41,114.72) node [anchor=north west][inner sep=0.75pt]    {$9$};
+% Text Node
+\draw (243.91,145.22) node [anchor=north west][inner sep=0.75pt]    {$16$};
+% Text Node
+\draw (96.91,26.01) node [anchor=north west][inner sep=0.75pt]    {$A$};
+% Text Node
+\draw (241.41,26.01) node [anchor=north west][inner sep=0.75pt]    {$B$};
+
+
+\end{tikzpicture}
+\end{center}
+\indentsec ពិនិត្យទំនាក់ទំនងរវាង $x$ និង $y$ ខាងលើ ។ ចំពោះតម្លៃនីមួយៗនៃ $x$ តើមានតម្លៃ $y$ ប៉ុន្មានដែលគេរកបាន? \\[2mm]
+\indentsec ចំពោះតម្លៃនីមួយៗនៃ $x$ គេអាចរកបានតម្លៃ $y$ តែមួយគត់ ។ ទំនាក់ទំនងនេះហៅថា \textcolor{red}{អនុគមន៍ពីសំណុំមួយទៅសំណុំមួយផ្សេងទៀត} ។ \\[2mm]
+\indentsec ពិនិត្យទំនាក់ទំនងរវាង $y^2 = x$ បើគេឱ្យតម្លៃ $ x = 4$ នោះគេបាន $ y = -2 $ ឬ $ y = 2$ ក្នុងករណីដែលតម្លៃ $x$ មួយបណ្តាលឱ្យ $y$ មានតម្លៃពីរបែបនេះ គេថា $y^2 = x $ មិនមែនជាអនុគមន៍ទេ ។
+\end{khmer}
+\begin{general}{}{}
+\begin{khmer}
+បើ $f$ ជាអនុគមន៍ពីសំណុំ $A$ ទៅសំណុំ $B$ នោះគេកំណត់សរសេរ
+\[ f : A \rightarrow B, \quad x \rightarrow y = f(x)\]
+$A$ ហៅថា \textcolor{red}{សំណុំដើម} ហើយ $x$ ជាធាតុដើមនិង $x$ ហៅថា \textcolor{red}{អថេរមិនអាស្រ័យ}។ \\[2mm]
+$B$ ហៅថា \textcolor{red}{សំណុំចុង} ហើយ $y$ ជារូបភាពនៃ $x$ តាម $f$ និង $y = f(x)$ ហៅថា \textcolor{red}{អថេរអាស្រ័យ} ។
+\end{khmer}
+\end{general}
+\section{{\khmerfont ដែនកំណត់និងសំណុំរូបភាព}}
+\begin{definition}{}{}
+\begin{khmer}
+\begin{enumerate}
+    \item ដែនកំណត់នៃអនុគមន៍ $f$ ដែលតាងដោយ $D$ គឺសំណុំអថេរ $x$ ដែលបណ្តាលឱ្យអនុគមន៍ $ y = f(x) $ មានតម្លៃ ។
+    \item សំណុំរូបភាពនៃអនុគមន៍ $f$ ដែលតាងដោយ $I$ គឺសំណុំតម្លៃ $ y = f(x)$ ចំពោះគ្រប់ $x$ នៅលើដែនកំណត់ $D$ ។
+\end{enumerate}
+\end{khmer}
+\end{definition}
+\begin{example}{{\khmerfont រកដែនកំណត់នៃអនុគមន៍}}{domain1}
+\begin{multicols}{2}
+\begin{enumerate}
+    \item $ y = - x + 3 $
+    \columnbreak
+
+    \item $ y = \dfrac{1}{x +1}$
+\end{enumerate}
+\end{multicols}
+\end{example}
+\begin{solution}{Solution Ex.\ref{exa:domain1}}{}
+\begin{multicols}{2}
+\begin{enumerate}
+    \item $D =\mathbb{R} $
+    \columnbreak
+
+    \item $ D = \mathbb{R} - \{-1\}$
+\end{enumerate}
+\end{multicols}
+\end{solution}
+\begin{example}{{\khmerfont រកសំណុំរូបភាពនៃអនុគមន៍ខាងក្រោម}}{domain2}
+\begin{multicols}{2}
+\begin{enumerate}
+    \item $y = x -2 $
+    \columnbreak
+
+    \item $y = 3x - 4 , (x < 2) $
+\end{enumerate}
+\end{multicols}
+\end{example}
+\begin{solution}{Solution Ex. \ref{exa:domain2}}{}
+\begin{multicols}{2}
+\begin{enumerate}
+    \item \( I = \{y | y \in \mathbb{R}\}\)
+    \columnbreak
+
+    \item \(I = \{y | y < 2\} \)
+\end{enumerate}
+\end{multicols}
+\end{solution}
+\section{{\khmerfont អនុគមន៍កើននិងអនុគមន៍ចុះ}}
+\begin{general}{}{}
+\begin{khmer}
+$f$ ជាអនុគមន៍កំណត់លើចន្លោះ $[a, b]$ ។
+\begin{enumerate}
+    \item បើ $\dfrac{\Delta f}{\Delta x} > 0$ នោះគេថា $f$ ជាអនុគមន៍កើនលើចន្លោះ $[a,b]$ ។
+    \item បើ $\dfrac{\Delta f}{\Delta x} < 0$ នោះគេថា $f$ ជាអនុគមន៍ចុះលើចន្លោះ $[a,b]$ ។
+\end{enumerate}
+\end{khmer}
+\end{general}
+\begin{example}{}{6.1.3.1}
+\begin{khmer}
+គេឱ្យអនុគមន៍ $f(x) = 2x + 1$ សិក្សាថាភាពកើនឡើងឬចុះនៃអនុគមន៍។
+\end{khmer}
+\end{example}
+\begin{solution}{Solution Ex.\ref{exa:6.1.3.1}}{}
+\begin{khmer}
+សិក្សាភាពកើនឡើងឬចុះនៃអនុគមន៍ $f(x)$ ដោយប្រើផលធៀប $\dfrac{\Delta f}{\Delta x}$
+\[\dfrac{\Delta f}{\Delta x} = \dfrac{f(x_2) - f(x_1)}{x_2 - x_1} = \dfrac{(2x_2+ 1)- (2x_1 + 1)}{x_2 -x_1} = 2 > 0\]
+នោះជាអនុគមន៍កើន ។
+\end{khmer}
+\end{solution}
+\section{{\khmerfont ក្រាបនៃអនុគមន៍}}
+\begin{general}{}{6.1.4.1}
+\begin{khmer}
+ក្រាបនៃអនុគមន៍ $y = f(x) $ គឺជាសំណុំចំណុច $(x,y)$ នីមួយៗនៅក្នុងដែនកំណត់ $D$ នៃអនុគមន៍ $f$ ហើយ $y = f(x)$ ។ ក្រាប $f$ ជាសំណុំ $\{(x,y)|y = f(x), x \in D\}$
+\end{khmer}
+\end{general}
+\section{{\khmerfont អនុគមន៍ច្រាស}}
+\begin{general}{}{6.1.5.1}
+\begin{khmer}
+បើ $f$ ជាអុគមន៍មួយ
+\begin{itemize}
+    \item $f$ មានអនុគមន៍ច្រាស $f^{-1}$
+    \item ​$b$ ជារូបភាពនៃ $a$ តាម $f \Leftrightarrow a$ ជារូបភាពនៃ $b$ តាម $f^{-1}$ មានន័យថា \[b = f(a) \Leftrightarrow a = f^{-1}(b)\]
+\end{itemize}
+\end{khmer}
+\end{general}
+\begin{rules}{{\khmerfont វិធាន}}{6.1.5.1}
+\begin{khmer}
+ដើម្បីរកអនុគមន៍ច្រាសនៃអនុគមន៍ $f$ គេត្រូវ
+\begin{enumerate}
+    \item ជំនួស $f(x)$ ដោយ $y$ ។
+    \item ប្តូរ $x$ ជា​ $y$ និង $y$ ជា $x$ គេបានសមីការថ្មី រួចទាញរកតម្លៃ $y$ ។
+    \item បើសមីការថ្មីនេះមិនតាង $y$ ជាអនុគមន៍នៃ $x$ ទេ នោះអនុគមន៍ $f$ គ្មានអនុគមន៍ច្រាសទេ ។
+    \item ជំនួស $y$ ដោយ $f^{-1}$ ។
+\end{enumerate}
+\end{khmer}
+\end{rules}
+\begin{example}{}{6.1.5.1}
+\begin{khmer}
+\begin{enumerate}
+    \item រកអនុគមន៍ច្រាសនៃអនុគមន៍ $f(x) =2x + 3 $​ ។
+    \item សង់ក្រាបតាងអនុគមន៍ $f$ និងអនុគមន៍ច្រាស $f^{-1}$ ។
+\end{enumerate}
+\end{khmer}
+\end{example}
+\begin{solution}{Solution Ex.\ref{exa:6.1.5.1}}{}
+\begin{khmer}
+\begin{enumerate}
+    \item ដែនកំណត់និងសំណុំរូបភាពនៃអនុគមន៍ $f(x) = 2x + 3 $ ជាសំណុំចំនួនពិតទាំងអស់ ។ ដូបនេះយើងអនុវត្តតាម {\english Rules \ref{rules:6.1.5.1}}៖
+    \begin{itemize}
+        \item ជំនួស $f(x)$ ដោយ $y$ គេបាន $y = 2x + 3$
+        \item ប្តូរ $x$ ជា $y$ និង $y$ ជា $x$ គេបាន $x = 2y + 3 $ \[\Rightarrow y = \dfrac{x -3}{2} = \dfrac{1}{2}x - \dfrac{3}{2}\]
+        \item ជំនួស $y$ ដោយ $f^{-1}(x)​ = \dfrac{1}{2}x - \dfrac{3}{2}$
+    \end{itemize}
+    ដូចនេះ អនុគមន៍ច្រាសនៃអនុគមន៍ $f(x) = 2x +3 $ គឺ $f^{-1}(x)= \dfrac{1}{2}x - \dfrac{3}{2}$ ។
+\end{enumerate}
+\end{khmer}
+\end{solution}

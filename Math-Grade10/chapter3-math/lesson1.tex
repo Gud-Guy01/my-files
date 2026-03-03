@@ -1,0 +1,374 @@
+% lesson 1
+\lesson{\textcolor{blue}{Quadratic Equations in One Variable}}
+\begin{translate}
+\begin{khmer}
+សមីការដឺក្រេទី ២ មានមួយអញ្ញាត 
+\end{khmer}
+\end{translate}
+\section{Complex Numbers ({\khmerfont ចំនួនកុំផ្លិច})}
+\noindent In real numbers, we cannot take the square root of a negative number. Complex numbers solve this problem.
+\subsection{Imaginary Unit ({\khmerfont ឯកតានិមិត្ត})}
+\begin{definition}{Imaginary Unit}{imaginaryunit}
+\noindent The imaginary unit is denoted by $i$, where
+\[
+i^2 = -1 \text{ or } i = \sqrt{-1}
+\]
+\end{definition}
+\begin{remark}{}{imaginaryunit1}
+There is no \noindent \textbf{real numbers} whose square equals $-1$. \\
+\noindent That is why we introduce a new number $i$.
+\end{remark}
+
+\subsection{Square Root of a Negative Number }
+\begin{translate}
+\begin{khmer}
+ឬសការេនៃចំនួនអវិជ្ជមាន
+\end{khmer}
+\end{translate}
+\noindent For any positve real number $a$ 
+\[
+\sqrt{-a} = \sqrt{-1} \sqrt{a} = i \sqrt{a}
+\]
+
+\begin{example}{Square Root of a Negative Number}{squarerootofanegativenumber1}
+\[
+\sqrt{-9} = \sqrt{-1} \sqrt{9} = i \sqrt{9} = 3i.
+\]
+\end{example}
+
+\subsection{Definition of Complex Number}
+
+\begin{definition}{Complex Number}{complexnumber}
+\noindent A \textbf{complex number} $z$ is a number of the form:
+\[
+z = a +bi
+\]
+\noindent Where:
+\begin{itemize}
+    \item $a$ : real part ({\khmerfont ផ្នែកពិត}, $Re(z)$)
+    \item $b$ : imaginary part ({\khmerfont ផ្នែកនិមិត្ត }, \(Im(z)\))
+\end{itemize}
+\end{definition}
+
+\begin{longtable}{ll}
+\hline
+Type & Form \\\hline
+Real number & $a + 0i$ \\
+Pure imaginary & $0 + bi$ \\
+Complex & $a+bi$, where $b \neq 0$ \\ \hline 
+\caption{Type of complex numbers}
+\label{tab:typeofcomplexnumber}
+\end{longtable}
+
+
+
+
+\subsection{Equality of Complex Numbers ({\khmerfont ចំនួនកុំផ្លិចស្មើគ្នា})}
+\begin{definition}{Equality of Complex Numbers}{equalityofcomplexnumber}
+\noindent Two complex number $a+bi$ and $c + di$ are \textbf{equal} if and only if their real pars are equal and their imaginary parts are equal:
+\[
+a =c \text{ and } b =d
+\]
+\end{definition}
+
+\subsection{Operations on Complex Numbers}
+\begin{translate}
+\begin{khmer}
+ប្រមាណវិធីលើចំនួនកុំផ្លិច    
+\end{khmer}
+\end{translate}
+\subsubsection{Addition and Subtraction ({\khmerfont វិធីបូក និង វិធីដក})}
+\begin{formula}{Addition and Subtraction}{additionandsubstraction}
+\begin{align*}
+(a + bi ) + (c + di) & = (a +c) + (b + d)i \\
+(a + bi ) - (c + di) & = (a +c) - (b + d)i
+\end{align*}
+\end{formula}
+\subsubsection{Multiplication of Complex Numbers ({\khmerfont វិធីគុណ})}
+\begin{definition}{}{}
+\noindent Use distributive property and remember definition \ref{def:imaginaryunit}:
+\begin{align*}
+(a + bi)  (c + di) &= ac + adi + bci + bdi^2 \\
+&= ac + (ad + bc) i - bd \\
+& = (ac - bd) + (ad + bc) i
+\end{align*}
+\end{definition}
+\begin{example}{}{}
+
+\begin{align*}
+    (2 + i ) ( 3 - i)  & = 6 - 2i + 3i - i^2 \\
+    & = 6 + i  -(-1) \\
+    & = 7 + i
+\end{align*}
+\end{example}
+
+\subsubsection{Complex Conjugate ({\khmerfont ចំនួនកុំផ្លិចឆ្លាស់})}
+\begin{definition}{Complex Conjugate}{complecconjugate}
+\noindent The \textbf{conjugate} of:
+\[
+z = a + bi
+\]
+is:
+\[
+\overline{z} = a - bi
+\]
+\end{definition}
+\begin{important}{Important Property}{complexconjugate}
+\[
+(a + bi) ( a - bi) = a^2 - (bi)^2 = a^2 + b^2.
+\]
+
+\noindent This is very important for division.
+\end{important}
+
+
+\subsection{Division of Complex Numbers ({\khmerfont វិធីចែកចំនួនកុំផ្លិច})}
+
+\begin{definition}{Division of Comples Numbers}{divisionofcomplexnumber}
+\noindent To divied:
+\[
+\dfrac{a + bi}{c + di}
+\]
+
+\noindent Multiply numerator ({\khmerfont ភាគយក}) and denominator ({\khmerfont ភាគបែង}) by the conjugate of denominator:
+\[
+\dfrac{a+bi}{c + di} = \dfrac{a+bi}{c + di}\cdot \dfrac{c-di}{c - di}
+\]
+
+\noindent This makes denominator real.
+\end{definition}
+
+\section{Solving Quadratic Equations}
+\begin{general}{General Form of Quadratic Eq.}{generalformofquadraticeq.}
+\[ax^2 + bx +c =0\]
+
+Where, $a,b,c$ is coefficients, $a \neq 0$ 
+\end{general}
+\subsection{Solving by Factoring ({\khmerfont ដោះស្រាយតាមផលគុណកត្តា})}
+\noindent Setting the equation to:
+\[
+(x - p)(x-q) = 0
+\]
+\begin{general}{}{solvingbyfactor1}
+The product of two or more factors is equal to zero if, and only if, at least one of the factors is zero. 
+\[
+A \times B \times \cdots \times N = 0
+\]
+If and only if
+\[
+A =0 \text{ or } B = 0, \ldots \text{ or } N =0.
+\]
+\end{general}
+\begin{example}{Solve the Equation}{solvingbyfactoring1}
+\[
+x^2 - 5x + 6 = 0
+\]
+\end{example}
+\begin{solution}{Solution Example \ref{exa:solvingbyfactoring1}}{}
+\begin{align*}
+x^2 - 5x + 6 & = 0 \\
+(x -2) ( x -3) & = 0 
+\end{align*}
+
+Therefore, \[x -2 = 0 \Rightarrow x =2 , \text{ or } x -3 =0 \Rightarrow x = 3\]
+\end{solution}
+
+\subsection{Solving by Square Root Method ({\khmerfont តាមលក្ខណៈឬសការេ})}
+\begin{definition}{Solving by Square Root}{solvingbysquareroot}
+\noindent Equation $x^2 =b$ which $b$ is positive number has two difference roots such as 
+\[
+x_1 = -\sqrt{b}, \quad x_2 = \sqrt{b}
+\]
+\end{definition}
+\begin{example}{Solving the following equation}{solvingbysquarerootmethod1}
+\begin{multicols}{2}
+\begin{enumerate}
+    \item $x^2 + 9 = 0$ 
+    \columnbreak
+    \item $2 (3x - 5)^2 + 32 = 0$
+\end{enumerate}
+\end{multicols}
+\end{example}
+\begin{solution}{Solution of Example \ref{exa:solvingbysquarerootmethod1}}{}
+\begin{enumerate}
+    \item $\begin{aligned}[t]
+     x^2 + 9 & = 0 \\
+     x^2 & = -9
+    \end{aligned}$ \\
+Thus, \(x_1 = \sqrt{-9} = 3i \), \quad \(x_2 = - \sqrt{9} = - 3i\)
+
+    \item $\begin{aligned}[t]
+     2 (3x - 5)^2 + 32 & = 0 \\
+     (3x - 5 )^2 & = - \dfrac{32}{2} = - 16
+    \end{aligned}$ \\
+Thus, $\begin{cases}
+\begin{aligned}
+3x - 5 &= \sqrt{-16} \\
+ & = 4i \Rightarrow x = \dfrac{4i + 5}{3}
+\end{aligned}\\
+\begin{aligned}
+3x - 5 &= -\sqrt{-16} \\
+& =- 4i \Rightarrow x = \dfrac{-4i + 5}{3}
+\end{aligned}
+\end{cases}$
+\end{enumerate}
+\end{solution}
+\subsection{Completing the Square ({\khmerfont បំពេញជាការេទ្វេធា})}
+\noindent Completing the Transforming the equation into the form:
+\[
+(x + d)^2 =e.
+\]
+\begin{definition}{Completing the Square}{completingthesquare1}
+\begin{khmer}
+\noindent ដើម្បីបំពេញជាការេទ្វេធា ចំពោះកន្សោម $x^2 + bx$ គេបូកនឹង $\left(\dfrac{b}{2}\right)^2$ ដែលជាការេនៃពាក់កណ្តាលមេគុណនៃ $x$ គេបាន $x^2 + bx + \left(\dfrac{b}{2}\right)^2 = \left( x + \dfrac{b}{2}\right)^2$ ។
+\end{khmer}
+\end{definition}
+\begin{example}{Solve the Equation}{completingthesquare1}
+\[
+x^2 + 6x + 5 =0
+\]
+\end{example}
+\begin{solution}{Solution of Ex. \ref{exa:completingthesquare1}}{}
+\noindent Move constant:
+\[
+x^2 + 6x = -5
+\]
+Add $\left(\dfrac{b}{2}\right)^2 $ which is, $\left(\dfrac{6}{2}\right)^2 = 9$ to both sides:
+\begin{align*}
+x^2 + 6x + 9 &= -5 +9   \\
+(x + 3)^2 &= 4
+\end{align*}
+Thus, $x + 3 = \pm 2 \Rightarrow x = -3 \pm 2.$
+\end{solution}
+\section{The Quadratic Formula for one variable.}
+% The Quadratic Formula for one variable.
+\begin{translate}
+\begin{khmer}
+រូបមន្តឬសសមីការដឺក្រេទី ២ មានមួយអញ្ញាត   
+\end{khmer}
+\end{translate}
+\begin{khmer}
+\noindent ដោះស្រាយសមីការ $ax^2 + bx + c = 0$ \\[2mm]
+ដើម្បី៎ឱ្យបានមេគុណ $x^2$ ស្មើនឹង $1$ គេចែកអង្គទាំងពីរនឹង $a$ ។ នោះគេបាន 
+\[
+x^2 + \dfrac{b}{a} x + \frac{c}{a} = 0
+\]
+លើក $\dfrac{c}{a}$ ទៅអង្គទី $2$ គេបាន
+\[
+x^2 + \dfrac{b}{a} x  =- \frac{c}{a} 
+\]
+បូក $\left(\dfrac{b}{2a}\right)^2$ លើអង្គទាំង ២ ( មើល {\english{Definition} \ref{def:completingthesquare1}}) គេបាន 
+\begin{align*}
+x^2 + \dfrac{b}{a} x + \left(\dfrac{b}{2a}\right)^2 &=- \frac{c}{a} + \left(\dfrac{b}{2a}\right)^2 \\
+\left(x + \frac{b}{2a}\right)^2 &= \dfrac{b^2 - 4ac}{4a^2}
+\end{align*}
+ដូចនេះ 
+\[
+x + \frac{b}{2a}= \pm \sqrt{\dfrac{b^2 - 4ac}{4a^2}} \Leftrightarrow x = -\frac{b}{2a}\pm \sqrt{\dfrac{b^2 - 4ac}{4a^2}}  
+\]
+គេបានឬសនៃសមីការដឺក្រេទី $2$ ដែល $x = \dfrac{-b \pm \sqrt{b^2 - 4 ac}}{2a}$ 
+\begin{itemize}
+    \item $x= \dfrac{-b \pm \sqrt{b^2 - 4 ac}}{2a}$
+ ហៅថា \textcolor{red}{រូបមន្តឬសនៃសមីការដឺក្រេទី} $2$ ។
+    \item កន្សោម $b^2 - 4ac$ តាងដោយ $\Delta$ ហៅថា \textcolor{red}{ឌីសគ្រីមីណង់នៃសមីការដឺក្រេទី} $2$ ។
+\end{itemize}
+\[
+    \Delta = b^2 - 4 ac
+\]
+\end{khmer}
+
+\begin{general}{}{discriminant}
+The roots of Equation 
+\[
+ax^2 +bx + c = 0
+\]
+by discriminat $\Delta = b^2 - 4ac$
+\begin{enumerate}
+    \item If $\Delta > 0$ then equation has Two distinct real roots.
+    \[
+    x_{1,2} = \dfrac{-b \pm \sqrt{\Delta}}{2a}
+    \]
+    \item If $\Delta = 0$ then equation has one real root.
+    \[
+    x_1 = x_2 = \dfrac{-b}{2a}
+    \]
+    \item If $\Delta < 0$ then equation has Two complex conjugate roots.
+    \[
+    x_{1,2}  = \dfrac{-b \pm i \sqrt{-\Delta}}{2a}
+    \]
+\end{enumerate}
+\end{general}
+
+
+\section{Relationship Between Roots and Coefficients}
+\subsection{Sum and Product of Roots}
+\begin{general}{}{sumandproductofroots1}
+\begin{khmer}
+ទំនាក់ទំនងរវាងឬស និងមេគុណនៃសមីការដឺក្រេទី $2$ \\
+បើ $\alpha$ និង $\beta$ ជាឬសពីរនៃសមីការដឺក្រេទី $2$
+\[
+ax^2 + bx + c = 0, \quad a \neq 0
+\]
+នោះ 
+\[
+\alpha + \beta = -\dfrac{b}{a}, \quad \alpha \beta = \dfrac{c}{a}.
+\]
+\end{khmer}
+\end{general}
+\subsubsection{Applications}
+\begin{general}{}{}
+\begin{enumerate}
+    \item \begin{khmer}
+    បើ $a +b + c= 0$ សមីការ $ax^2 + bx + c = 0, (a\neq 0)$ មានឬស 
+    \[
+    x_1 = 1 ,\quad x_2 = \dfrac{c}{a}
+    \]
+    \end{khmer}
+    \item \begin{khmer}
+    បើ $a - b +c =0$ សមីការ $ax^2 + bx + c = 0, (a \neq 0)$ មានឬស
+    \[
+    x_1 = -1,  \quad x_2 = - \dfrac{c}{a}
+    \]
+    \end{khmer}
+\end{enumerate}
+\end{general}
+
+\subsection{Factoring Quadratic Expression}
+\begin{translate}
+\begin{khmer}
+ការដាក់កន្សោមដឺក្រេទី $2$ ជាផលគុណកត្តា
+\end{khmer}
+\end{translate}
+\begin{khmer}
+\noindent គេមានសមីការ $ax^2 + bx + c = 0$ មានឬស $\alpha$ និង $\beta$ ។ \\
+គេបានតាមទំនាក់ទំនងឬសនិងមេគុណ  $\alpha + \beta  = - \dfrac{b}{a}, \quad \alpha \beta = \dfrac{c}{a}$ (មើល {\english In General \ref{gen:sumandproductofroots1}}) ។ នោះគេបាន 
+\begin{align*}
+ax^2 + bx + c & = a\left(x^2 + \frac{b}{a}x + \frac{c}{a}\right) \\
+& = a\left[x^2 - (\alpha + \beta)x + \alpha \beta \right] \\
+& = a(x - \alpha)(x-\beta).
+\end{align*}
+\end{khmer}
+\begin{general}{}{}
+\begin{khmer}
+បើសមីការ $ax^2 + bx + c = 0$ មានឬសពីរផ្សេងគ្នា $\alpha$ និង $\beta$ នោះកន្សោមសមីការដឺក្រេទី $2$ 
+\[
+ax^2 + bx + c = a(x-\alpha) (x-\beta).
+\]
+\end{khmer}
+\end{general}
+\subsection{Forming Equation from Roots}
+\begin{general}{}{}
+\begin{khmer}
+សមីការដឺក្រេទី $2$ ដែល $\alpha$ និង $\beta$ ជាឬសហើយ 
+\[
+\alpha + \beta = S\text{ និង } \alpha \beta = P
+\]
+នោះសមីការមានរាង
+\[
+x^2 - Sx + P = 0.
+\]
+\end{khmer}
+\end{general}
+
+\section{Applications of Quadratic Equations}
+\noindent This involves solving \enquote{word problems} where you translate a scenario (like finding the dimensions of a rectangular field given its area) into a quadratic equation to find the solution.

@@ -1,0 +1,229 @@
+%--------- Lesson2 -----------%
+\lesson{\textcolor{blue}{Sets}}
+\section{Concept of a Set}
+\begin{definition}{Definition of Set}{conceptofaset1}
+A set is a well-defined collection of distinct objects, called elements. \\
+The number of elements of a set $A$ is define as $n(A).$
+\end{definition}
+\begin{translate}
+\begin{khmer}
+សំណុំគឺជាបណ្តុំនៃវត្ថុ ឬធាតុដែលត្រូវបានកំណត់លក្ខណៈយ៉ាងច្បាស់លាស់
+\end{khmer}
+\end{translate}
+\noindent If an object belong to a set $A$, we write :
+\[x \in A\]
+If it does not belong :
+\[x \notin A\]
+\subsection{Defining a Set}
+\noindent There are two ways to write a Set :
+\subsubsection{Roster/Listing Method}
+\begin{translate}
+{\khmerfont សំណុំកំណត់តាមការរៀបរាប់ធាតុ}
+\end{translate}
+We list all elements inside braces $\{ \}$.
+\begin{example}{Roster form}{rostermethod1}
+\[A = \left\{1,2,3,4\right\}, \quad n(A)=4.\]
+\end{example}
+\begin{remark}{}{rostermethod1}
+Elements are not repeated and order does not matter.
+\end{remark}
+\begin{example}{}{rostermethod2}
+\[\left\{1,2,3\right\} =\left\{3,2,1\right\} \]
+\end{example}
+\begin{remark}{}{rostermethod2}
+A set that has no element, called \textbf{Empty Set} ({\khmerfont សំណុំទទេ}) represented by $\emptyset$ or $\{\}$. Then \[n(\emptyset) = 0\]
+\end{remark}
+\subsubsection{Set-Builder Form}
+\begin{translate}
+{\khmerfont សំណុំកំណត់តាមលក្ខណៈរូបធាតុ}
+\end{translate}
+\noindent We describe elements using a property.
+\begin{example}{Set-builder notation}{setbuilderform}
+\[A = \left\{x | x \text{ is an even number less than 10}\right\}\]
+\end{example}
+\begin{general}{General Form of Set-builder}{setbuilderform}
+\[A = \left\{x | x \text{ condition on $x$} \right\} \]
+\end{general}
+
+\subsection{Finite and Infinite Sets}
+\begin{translate}
+{\khmerfont សំណុំរាប់អស់និងអនន្ត}
+\end{translate}
+\subsubsection{Finite Set}
+\noindent Has a limited number of elements.
+\begin{example}{}{finiteset}
+\[A = {1,2,3}\]
+\end{example}
+\subsubsection{Infinite Set}
+\noindent Has infinitely many elements.
+\begin{example}{}{infiniteset}
+\[\mathbb{N} = {1,2,3,\ldots}\]
+\end{example}
+
+
+\subsection{Sets with Non-numeric Elements}
+\begin{translate}
+{\khmerfont សំណុំដែលមានធាតុមិនមែនជាចំនួន}
+\end{translate}
+\noindent Elements can be letters, names, objects, etc.
+\begin{example}{}{}
+\[B = \{a,b,c\}\]
+\end{example}
+\begin{important}{}{infiniteset}
+A set is not only about numbers.
+\end{important}
+
+
+\subsection{Set Relationship}
+\subsubsection{Equal Sets ({\khmerfont {សំណុំស្មើរគ្នា}})}
+\begin{definition}{Equal Sets}{equalset}
+Two sets $A$ and $B$ are equal if they contain exactly the same elements.
+\[A = B \iff \text{every element of } A \text{ is in } B \text{ and vice versa}\]
+\end{definition}
+
+\begin{remark}{What is vice versa ?}{equalset}
+A very common example in set theory:\\
+Two sets are equal if and only if they are subsets of each other. \\
+Here the condition works vice versa:
+\begin{itemize}
+    \item If $A =B$, then $A \subseteq B $ and $B \subseteq A$
+    \item If $A \subseteq B $ and $B \subseteq A$, then $A = B$
+\end{itemize}
+So this is a two-way (vice versa) relationship.
+\end{remark}
+
+\subsubsection{Subset ({\khmerfont សំណុំរង})}
+\begin{definition}{Subset}{subset1}
+Set $A$ is a subset of $B$ if every element of $A$ belongs to $B$.
+\[A \subseteq B \iff \forall x \in A \implies x \in B\]
+\end{definition}
+\begin{general}{}{subset1}
+\begin{itemize}
+    \item If $A$ is a \textbf{subset} of $B$ it's mean that $A\subseteq B$, Then $n(A) \leq n(B)$.
+    \item If is a\textbf{ proper subset} ({\khmerfont សំណុំរងផ្ទាល់}) of $B$ it's mean that $A\subset B$, Then $n(A) < n(B)$.
+\end{itemize}
+\end{general}
+\begin{remark}{}{subset1}
+\begin{itemize}
+    \item For all Set $A$, we have $A\subseteq A$, then $\emptyset \subseteq A$.
+    \item If a Set $A$ which not a subset of a Set $B$, then we define as $A \not \subset B $.
+\end{itemize}
+\end{remark}
+
+
+
+
+\subsubsection{Universal Set ({\khmerfont សំណុំសកល})}
+\begin{definition}{}{universalset}
+The universal set $U$ contains all elements under discussion.
+\end{definition}
+\begin{example}{}{}
+ If we studying natural numbers less than 10, then \[U =\{1,2,3,4,5,6,7,8,9\}\]
+\end{example}
+
+\subsubsection{Complement of a Set ({\khmerfont សំណុំរងបំពេញ})}
+\begin{definition}{}{complementset1}
+The complement of a set $A$ is the set of elements in $U$ that are not in $A$. represented by $\overline{A}$. which mean that \[\overline{A} = \left\{x \in U \left| x \not \in A\right.\right\}.\]
+\end{definition}
+\begin{general}{}{complementset1}
+If $U$ is a universal set and $\overline{A}$ is complement of a set $A$, Then \[n(\overline{A}) = n(U) - n(A).\]
+\end{general}
+
+\section{Set Operation ({\khmerfont ប្រមាណវិធីលើសំណុំ})}
+\subsection{Intersection ({{\khmerfont ប្រសព្វនៃសំណុំ} $\cap$})}
+\begin{definition}{Intersection}{intersection1}
+The set containing elements that are \textbf{common} to both sets.
+\[A \cap B = \left\{ x | x \in A \text{ and } x \in B\right\}\]
+Number of elements of $A \cap B$ represented by $n(A\cap B)$.
+\end{definition}
+\begin{general}{}{intersection1}
+A set $A$ and a set $B$ is \textbf{Disjoint Sets}({\khmerfont សំណុំដាច់គ្នា}) if $A \cap B = \emptyset$.
+\end{general}
+\subsection{Union ({\khmerfont ប្រជុំនៃសំណុំ} $ \cup $)}
+\begin{definition}{Union}{union1}
+The set containing \textbf{all} elements from both sets.
+\[A \cup B = \left\{ x | x \in A \text{ or } x \in B\right\}.\]
+Number of elements of $A \cup B$ represented by $n(A\cup B)$.
+\end{definition}
+
+\section{Properties of Set Operation}
+\begin{translate}
+\begin{khmer}
+លក្ខណៈនៃប្រមាណវិធីលើសំណុំ
+\end{khmer}
+\end{translate}
+\subsection{De Morgan ({{\khmerfont លក្ខណៈដឺម៉ះហ្គង់}})}
+\begin{enumerate}
+    \item The complement of the union is the intersection of the complements.
+    \begin{translate}
+    {\khmerfont បំពេញនៃប្រជុំ ស្មើនឹង ប្រសព្វនៃបំពេញ ។}
+    \end{translate}
+    \begin{equation}
+    \overline{A \cup B} = \overline{A} \cap \overline{B}
+    \label{eq:demorgan1}
+    \end{equation}
+    \item The complement of the intersection is the union of the complements.
+    \begin{translate}
+    {\khmerfont បំពេញនៃប្រសព្វ ស្មើនឹង ប្រជុំនៃបំពេញ ។}
+    \end{translate}
+    \begin{equation}
+    \overline{A \cap B} = \overline{A} \cup \overline{B}
+    \label{eq:demorgan2}
+    \end{equation}
+\end{enumerate}
+\begin{proof}
+of equation (\ref{eq:demorgan1}). \\
+From Definition \ref{def:union1} we have
+\[A \cup B = \{x |x \in A \text{ or } x \in B\}\]
+Then
+\begin{align*}
+\overline{A \cup B } & = \{x |x \notin A \text{ and } x \notin B\}    \\
+& = \{x|x \notin A\} \cap \{x|x\notin B\} \\
+& = \overline{A} \cap \overline{B} \quad \text{proved.}
+\end{align*}
+
+\end{proof}
+\begin{proof}
+of equation (\ref{eq:demorgan2}). \\
+From Definition \ref{def:intersection1} we have
+\[A \cap B = \{x |x \in A \text{ And } x \in B\}\]
+Then
+\begin{align*}
+\overline{A \cap B } & = \{x |x \notin A \text{ or } x \notin B\}    \\
+& = \{x|x \notin A\} \cup \{x|x\notin B\} \\
+& = \overline{A} \cup \overline{B} \quad \text{proved.}
+\end{align*}
+
+\end{proof}
+
+\subsection{Associative property ({{\khmerfont លក្ខណៈផ្គុំ}})}
+\noindent Suppose we have three sets $A,B$ and $C$ then we have:
+\begin{equation}
+A \cap (B \cap C) = (A \cap B) \cap C
+\label{eq:associative1}
+\end{equation}
+\begin{equation}
+A \cup (B \cup C) = (A\cup B)\cup C
+\label{eq:associative2}
+\end{equation}
+\begin{proof}
+We can proof equation (\ref{eq:associative1}) and (\ref{eq:associative2}) by drawing \textbf{Venn Diagram}.
+\end{proof}
+\begin{remark}{Venn Diagram}{associativeproperty1}
+Used to visually represent relationships between sets.
+\end{remark}
+
+\subsection{Distributive property ({{\khmerfont លក្ខណៈបំបែក}})}
+
+\noindent Suppose we have three sets $A,B$ and $C$ then we have:
+\begin{equation}
+A \cap (B \cup C) = (A \cap B) \cup (A \cap C)
+\label{eq:distributive1}
+\end{equation}
+\begin{equation}
+A \cup (B \cap C) = (A\cup B) \cap (A\cup C)
+\label{eq:distributive2}
+\end{equation}
+\begin{proof}
+We can proof equation (\ref{eq:distributive1}) and (\ref{eq:distributive2}) by drawing \textbf{Venn Diagram}.
+\end{proof}

@@ -1,0 +1,290 @@
+% ██████╗  ██████╗  ██████╗ ██╗   ██╗███╗   ███╗███████╗███╗   ██╗████████╗
+% ██╔══██╗██╔═══██╗██╔═══██╗██║   ██║████╗  ████║██╔════╝████╗  ██║╚══██╔══╝
+% ██████╔╝██║   ██║██║   ██║██║   ██║██╔████╔██║█████╗  ██╔██╗ ██║   ██║
+% ██╔══██╗██║   ██║██║   ██║██║   ██║██║╚██╔╝██║██╔══╝  ██║╚██╗██║   ██║
+% ██║  ██║╚██████╔╝╚██████╔╝╚██████╔╝██║ ╚═╝ ██║███████╗██║ ╚████║   ██║
+% ╚═╝  ╚═╝ ╚═════╝  ╚═════╝  ╚═════╝ ╚═╝     ╚═╝╚══════╝╚═╝  ╚═══╝   ╚═╝
+
+% ==================== PACKAGES ====================
+\usepackage{fontspec}           % System fonts
+\usepackage{geometry}           % Margins
+\usepackage{etoolbox}           % Patching commands
+\usepackage{setspace}           % Line spacing
+\usepackage{titlesec}           % Custom heading sizes
+\usepackage{xcolor}             % Colors
+\usepackage{graphicx}           % Images
+\usepackage{amsmath, amssymb, mathtools, amsthm} % Math
+\usepackage{longtable}          % Long tables
+\usepackage{array, multirow}    % Tables
+\usepackage{tabularx, tabulary} % Advanced tables
+\usepackage{enumitem}           % Lists
+\usepackage{tikz}               % Graphics
+\usepackage{float}              % Figure positioning
+\usepackage{subcaption}         % Subfigures
+\usepackage{lastpage}           % Page numbering
+\usepackage{chngcntr}           % Counter manipulation
+\usepackage{lipsum}             % Placeholder text
+\usepackage{csquotes}           % Quotations
+\usepackage{pdfpages}           % Include PDFs
+\usepackage{fancyhdr}           % Headers and footers
+\usepackage{tocloft}            % Table of contents
+\usepackage{multicol}           % Multiple columns
+\usepackage{wrapfig}            % Wrapped figures
+\usepackage{verbatim}           % Comments
+
+% to counter headheight warning
+\setlength{\headheight}{25pt}
+
+% ==================== TCOLORBOX ====================
+\usepackage[most]{tcolorbox}
+\tcbuselibrary{breakable, theorems}
+
+% ==================== HYPERREF (ALWAYS LAST BEFORE BOOKMARK) ====================
+\usepackage[unicode=true,
+            pdfencoding=auto,
+            psdextra,
+            bookmarks=true,
+            bookmarksnumbered=true,
+            bookmarksopen=true,
+            linktoc=all,
+            breaklinks=true,
+            colorlinks=false,
+            allcolors=blue]{hyperref}
+\usepackage{bookmark}
+%mini toc
+% ==================== MINI-TOC (PER CHAPTER) ====================
+\usepackage{minitoc}
+
+\mtcsetdepth{minitoc}{2}                    % 2 = up to subsection, 3 = up to subsubsection
+\mtcsetfont{minitoc}{section}{\small\rmfamily}
+\mtcsettitlefont{\large\bfseries\color{blue}}
+\renewcommand{\mtctitle}{Contents of Chapter \thechapter}
+\mtcsetrules{minitoc}{off}                  % cleaner look
+\setlength{\mtcindent}{0pt}                 % no left indent
+
+
+% ==================== TOC / LOF / LOT SETTINGS ====================
+\renewcommand{\cftfigpresnum}{Figure }
+\renewcommand{\cftfigaftersnum}{ }
+\setlength{\cftfignumwidth}{2.5cm}
+
+\renewcommand{\cfttabpresnum}{Table }
+\renewcommand{\cfttabaftersnum}{ }
+\setlength{\cfttabnumwidth}{2.5cm}
+
+\renewcommand{\cftchappresnum}{\color{red}CHAPTER }
+\renewcommand{\cftchapaftersnum}{ }
+\setlength{\cftchapnumwidth}{8em}
+
+\renewcommand{\cftchapafterpnum}{\vskip0pt}
+\renewcommand{\cftsecafterpnum}{\vskip0pt}
+
+% ==================== LANGUAGE ====================
+\usepackage{polyglossia}
+\setdefaultlanguage{english}
+\setotherlanguage{khmer}
+\newfontfamily\khmerfont[
+    Script=Khmer,
+    Scale=MatchLowercase,
+    UprightFont=*,
+    BoldFont=*,
+    ItalicFont=*,
+    BoldItalicFont=*,
+    SmallCapsFont=*,
+    AutoFakeBold=1.5,
+    AutoFakeSlant=0.2
+]{Khmer OS}
+
+% ==================== GEOMETRY ====================
+\geometry{
+  inner=4cm,
+  outer=2.5cm,
+  top=2.5cm,
+  bottom=2.5cm
+}
+
+% ==================== MATH SETTINGS ====================
+\numberwithin{equation}{chapter}
+\renewcommand{\theequation}{Eq.\thechapter.\arabic{equation}}
+
+\AtBeginDocument{
+  \everymath{\color{blue}}
+  \AtBeginEnvironment{align}{\color{blue}}
+  \AtBeginEnvironment{align*}{\color{blue}}
+  \AtBeginEnvironment{equation}{\color{blue}}
+  \AtBeginEnvironment{equation*}{\color{blue}}
+  \setlength{\abovedisplayskip}{5pt}
+  \setlength{\belowdisplayskip}{5pt}
+  \setlength{\jot}{2pt}
+}
+
+\allowdisplaybreaks
+
+% ==================== SECTION FORMATTING ====================
+\titleformat{\chapter}[display]
+  {\normalfont\bfseries\Huge}
+  {\color{blue}CHAPTER \thechapter}
+  {20pt}
+  {\Huge}
+
+\titleformat{\section}
+  {\normalfont\fontsize{16}{20}\bfseries}{\thesection}{1em}{}
+\titleformat{\subsection}
+  {\normalfont\fontsize{14}{18}\bfseries}{\thesubsection}{1em}{}
+\titleformat{\subsubsection}
+  {\normalfont\fontsize{12}{16}\bfseries}{\thesubsubsection}{1em}{}
+
+\titlespacing{\section}{0pt}{8pt}{4pt}
+\titlespacing{\subsection}{0pt}{6pt}{3pt}
+\titlespacing{\subsubsection}{0pt}{4pt}{2pt}
+
+% ==================== COUNTERS ====================
+\newcounter{lesson}[chapter]
+\counterwithin{section}{lesson}
+\counterwithin{equation}{section}
+\counterwithin{figure}{section}
+\counterwithin{table}{section}
+
+\renewcommand{\thesection}{\thelesson.\arabic{section}}
+\renewcommand{\thefigure}{\thechapter.\thelesson.\arabic{section}.\arabic{figure}}
+\renewcommand{\thetable}{\thechapter.\thelesson.\arabic{section}.\arabic{table}}
+
+% ==================== LESSON COMMAND ====================
+\newcommand{\lesson}[1]{%
+  \refstepcounter{lesson}%
+  \section*{Lesson \thelesson : \textcolor{blue}{#1}}%
+  \addcontentsline{toc}{section}{%
+    \texorpdfstring{%
+      \protect\textcolor{blue}{LESSON} \thelesson : #1%
+    }{%
+      LESSON \thelesson : #1%
+    }%
+  }%
+}
+
+% ==================== LIST SETTINGS ====================
+\setlist{topsep=2pt, itemsep=2pt, parsep=0pt}
+\setlist[enumerate,1]{label=\textcolor{red}{\arabic*}., leftmargin=2em}
+\setlist[enumerate,2]{label=\alph*), leftmargin=3em}
+\setlist[itemize]{label=\textcolor{red}{\textbullet}, leftmargin=2em}
+
+% ==================== TCOLORBOX ENVIRONMENTS ====================
+\newtcbtheorem[number within=section]{definition}{Definition}{
+  colback=blue!5, colframe=blue!50, fonttitle=\bfseries,
+  sharp corners, breakable, separator sign={:}
+}{def}
+
+\newtcbtheorem[number within=section]{example}{Example}{
+  colback=green!5, colframe=green!50, fonttitle=\bfseries,
+  sharp corners, breakable, separator sign={:}
+}{exa}
+
+\newtcbtheorem[number within=section]{remark}{Remark}{
+  colback=orange!5, colframe=orange!50, fonttitle=\bfseries,
+  sharp corners, breakable, separator sign={:}
+}{rem}
+
+\newtcbtheorem[number within=section]{note}{Note}{
+  colback=yellow!5, colframe=yellow!50, fonttitle=\bfseries,
+  sharp corners, breakable, separator sign={:}
+}{note}
+
+\newtcbtheorem[number within=section]{important}{Important}{
+  colback=red!5, colframe=red!50, fonttitle=\bfseries,
+  sharp corners, breakable, separator sign={:}
+}{imp}
+
+\newtcbtheorem[number within=section]{formula}{Formula}{
+  colback=purple!5, colframe=purple!50, fonttitle=\bfseries,
+  sharp corners, breakable, separator sign={:}
+}{for}
+
+\newtcbtheorem[number within=section]{assume}{Assume}{
+  colback=purple!5, colframe=purple!50, fonttitle=\bfseries,
+  sharp corners, breakable, separator sign={:}
+}{assume}
+
+\newtcbtheorem[number within=section]{tip}{Tip}{
+  colback=purple!5, colframe=purple!50, fonttitle=\bfseries,
+  sharp corners, breakable, separator sign={:}
+}{tip}
+
+\newtcbtheorem[number within=section]{general}{In General}{
+  colback=purple!5, colframe=purple!50, fonttitle=\bfseries,
+  sharp corners, breakable, separator sign={:}
+}{gen}
+
+\newtcbtheorem[number within=section]{rules}{Rules}{
+  colback=purple!5, colframe=purple!50, fonttitle=\bfseries,
+  sharp corners, breakable, separator sign={:}
+}{rules}
+
+\newtcbtheorem[number within=section]{property}{Properties}{
+  colback=purple!5, colframe=purple!50, fonttitle=\bfseries,
+  sharp corners, breakable, separator sign={:}
+}{prop}
+
+\newtcolorbox{translate}{
+  colback=gray!5, colframe=gray!50, fonttitle=\bfseries,
+  title=Translation, enhanced, breakable
+}
+
+\newtcolorbox{objective}{
+  colback=gray!5, colframe=gray!50, fonttitle=\bfseries,
+  title=Objective, enhanced, breakable
+}
+
+\newtcbtheorem[number within=section]{solution}{Solution}{
+  colback=purple!5, colframe=purple!50, fonttitle=\bfseries,
+  sharp corners, breakable, separator sign={:}
+}{sol}
+
+% ==================== BLANK PAGES ====================
+\newcommand{\blankpages}[1]{\foreach \i in {1,...,#1}{\newpage\thispagestyle{empty}\null}}
+
+
+% ==================== HEADER/FOOTER ====================
+\fancypagestyle{maincontent}{%
+    \fancyhf{}
+    \fancyhead[RO,LE]{%
+      \begingroup
+      \selectlanguage{english}\scshape\rightmark
+      \endgroup
+    }
+    \fancyhead[LO,RE]{%
+      \begingroup
+      \selectlanguage{english}\color{blue}\scshape\leftmark
+      \endgroup
+    }
+    \fancyfoot[LO,RE]{%
+      \begingroup
+      \selectlanguage{english}\color{blue}\textit{prepared by} | HENG Bunleab
+      \endgroup
+    }
+    \fancyfoot[RO,LE]{%
+      \begingroup
+      \selectlanguage{english}\color{blue}{Page | \thepage\ /\ \pageref{LastPage}}
+      \endgroup
+    }
+    \renewcommand{\headrulewidth}{0.4pt}
+    \renewcommand{\footrulewidth}{0.4pt}
+    \renewcommand{\headrule}{\color{blue}\hrule width\headwidth height\headrulewidth \vskip-0.4pt}
+    \renewcommand{\footrule}{\color{red}\hrule width\headwidth height\footrulewidth \vskip-0.4pt}
+}
+
+\fancypagestyle{frontlists}{%
+    \fancyhf{}
+    \fancyhead[RO,LE]{%
+      \begingroup \selectlanguage{english}\normalfont\scshape\rightmark \endgroup
+    }
+    \fancyfoot[C]{%
+      \begingroup \selectlanguage{english}\color{blue}\thepage \endgroup
+    }
+    \renewcommand{\headrulewidth}{0.4pt}
+    \renewcommand{\footrulewidth}{0.4pt}
+    \renewcommand{\headrule}{\color{blue}\hrule width\headwidth height\headrulewidth \vskip-0.4pt}
+    \renewcommand{\footrule}{\color{red}\hrule width\headwidth height\footrulewidth \vskip-0.4pt}
+}
+
+\author{HENG Bunleab}
+\date{\today}

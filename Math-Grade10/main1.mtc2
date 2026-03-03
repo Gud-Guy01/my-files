@@ -1,0 +1,57 @@
+{\reset@font\mtcSfont\mtc@string\contentsline{section}{\noexpand \leavevmode \textcolor {red}{\textbf {Lesson}} 1: \textcolor {blue}{Logic}}{\reset@font\mtcSfont 7}{lesson.2.1}}
+{\reset@font\mtcSfont\mtc@string\contentsline{section}{\noexpand \leavevmode \numberline {1.1}Propositions}{\reset@font\mtcSfont 7}{section.2.1.1}}
+{\reset@font\mtcSfont\mtc@string\contentsline{section}{\noexpand \leavevmode \numberline {1.2}Logical Connectives}{\reset@font\mtcSfont 7}{section.2.1.2}}
+{\reset@font\mtcSSfont\mtc@string\contentsline{subsection}{\noexpand \leavevmode \numberline {1.2.1}Connective AND ({$\land $)}}{\reset@font\mtcSSfont 7}{subsection.2.1.2.1}}
+{\reset@font\mtcSSfont\mtc@string\contentsline{subsection}{\noexpand \leavevmode \numberline {1.2.2}Connective OR ({$\lor $)}}{\reset@font\mtcSSfont 7}{subsection.2.1.2.2}}
+{\reset@font\mtcSSfont\mtc@string\contentsline{subsection}{\noexpand \leavevmode \numberline {1.2.3}Connective NOT ({$\bar {}$})}{\reset@font\mtcSSfont 8}{subsection.2.1.2.3}}
+{\reset@font\mtcSSfont\mtc@string\contentsline{subsection}{\noexpand \leavevmode \numberline {1.2.4}Connective Implication ({$\DOTSB \tmspace +\thickmuskip {.2777em}\DOTSB \Relbar \joinrel \Rightarrow \tmspace +\thickmuskip {.2777em}$)}}{\reset@font\mtcSSfont 8}{subsection.2.1.2.4}}
+{\reset@font\mtcSSfont\mtc@string\contentsline{subsection}{\noexpand \leavevmode \numberline {1.2.5}Connective Equivalence ({$\DOTSB \tmspace +\thickmuskip {.2777em}\DOTSB \Leftarrow \joinrel \Rightarrow \tmspace +\thickmuskip {.2777em}$})}{\reset@font\mtcSSfont 8}{subsection.2.1.2.5}}
+{\reset@font\mtcSfont\mtc@string\contentsline{section}{\noexpand \leavevmode \numberline {1.3}Types of Mathematical Proofs}{\reset@font\mtcSfont 9}{section.2.1.3}}
+{\reset@font\mtcSSfont\mtc@string\contentsline{subsection}{\noexpand \leavevmode \numberline {1.3.1}Direct Proof}{\reset@font\mtcSSfont 9}{subsection.2.1.3.1}}
+{\reset@font\mtcSSfont\mtc@string\contentsline{subsection}{\noexpand \leavevmode \numberline {1.3.2}Proof by Contrapositive}{\reset@font\mtcSSfont 9}{subsection.2.1.3.2}}
+{\reset@font\mtcSSfont\mtc@string\contentsline{subsection}{\noexpand \leavevmode \numberline {1.3.3}Proof by Contradiction}{\reset@font\mtcSSfont 9}{subsection.2.1.3.3}}
+{\reset@font\mtcSSfont\mtc@string\contentsline{subsection}{\noexpand \leavevmode \numberline {1.3.4}Proof by Counterexample}{\reset@font\mtcSSfont 10}{subsection.2.1.3.4}}
+{\reset@font\mtcSSfont\mtc@string\contentsline{subsection}{\noexpand \leavevmode \numberline {1.3.5}Proof of Biconditional Statement}{\reset@font\mtcSSfont 11}{subsection.2.1.3.5}}
+{\reset@font\mtcSfont\mtc@string\contentsline{section}{\noexpand \leavevmode \textcolor {red}{\textbf {Lesson}} 2: \textcolor {blue}{Sets}}{\reset@font\mtcSfont 12}{lesson.2.2}}
+{\reset@font\mtcSfont\mtc@string\contentsline{section}{\noexpand \leavevmode \numberline {2.1}Concept of a Set}{\reset@font\mtcSfont 12}{section.2.2.1}}
+{\reset@font\mtcSSfont\mtc@string\contentsline{subsection}{\noexpand \leavevmode \numberline {2.1.1}Defining a Set}{\reset@font\mtcSSfont 12}{subsection.2.2.1.1}}
+{\reset@font\mtcSSSfont\mtc@string\contentsline{subsubsection}{\noexpand \leavevmode \numberline {2.1.1.1}Roster/Listing Method}{\reset@font\mtcSSSfont 12}{subsubsection.2.2.1.1.1}}
+{\reset@font\mtcSSSfont\mtc@string\contentsline{subsubsection}{\noexpand \leavevmode \numberline {2.1.1.2}Set-Builder Form}{\reset@font\mtcSSSfont 13}{subsubsection.2.2.1.1.2}}
+{\reset@font\mtcSSfont\mtc@string\contentsline{subsection}{\noexpand \leavevmode \numberline {2.1.2}Finite and Infinite Sets}{\reset@font\mtcSSfont 13}{subsection.2.2.1.2}}
+{\reset@font\mtcSSSfont\mtc@string\contentsline{subsubsection}{\noexpand \leavevmode \numberline {2.1.2.1}Finite Set}{\reset@font\mtcSSSfont 13}{subsubsection.2.2.1.2.1}}
+{\reset@font\mtcSSSfont\mtc@string\contentsline{subsubsection}{\noexpand \leavevmode \numberline {2.1.2.2}Infinite Set}{\reset@font\mtcSSSfont 13}{subsubsection.2.2.1.2.2}}
+{\reset@font\mtcSSfont\mtc@string\contentsline{subsection}{\noexpand \leavevmode \numberline {2.1.3}Sets with Non-numeric Elements}{\reset@font\mtcSSfont 14}{subsection.2.2.1.3}}
+{\reset@font\mtcSSfont\mtc@string\contentsline{subsection}{\noexpand \leavevmode \numberline {2.1.4}Set Relationship}{\reset@font\mtcSSfont 14}{subsection.2.2.1.4}}
+{\reset@font\mtcSSSfont\mtc@string\contentsline{subsubsection}{\noexpand \leavevmode \numberline {2.1.4.1}Equal Sets ({\khmerfont {សំណុំស្មើរគ្នា}})}{\reset@font\mtcSSSfont 14}{subsubsection.2.2.1.4.1}}
+{\reset@font\mtcSSSfont\mtc@string\contentsline{subsubsection}{\noexpand \leavevmode \numberline {2.1.4.2}Subset ({\khmerfont សំណុំរង})}{\reset@font\mtcSSSfont 14}{subsubsection.2.2.1.4.2}}
+{\reset@font\mtcSSSfont\mtc@string\contentsline{subsubsection}{\noexpand \leavevmode \numberline {2.1.4.3}Universal Set ({\khmerfont សំណុំសកល})}{\reset@font\mtcSSSfont 15}{subsubsection.2.2.1.4.3}}
+{\reset@font\mtcSSSfont\mtc@string\contentsline{subsubsection}{\noexpand \leavevmode \numberline {2.1.4.4}Complement of a Set ({\khmerfont សំណុំរងបំពេញ})}{\reset@font\mtcSSSfont 15}{subsubsection.2.2.1.4.4}}
+{\reset@font\mtcSfont\mtc@string\contentsline{section}{\noexpand \leavevmode \numberline {2.2}Set Operation ({\khmerfont ប្រមាណវិធីលើសំណុំ})}{\reset@font\mtcSfont 15}{section.2.2.2}}
+{\reset@font\mtcSSfont\mtc@string\contentsline{subsection}{\noexpand \leavevmode \numberline {2.2.1}Intersection ({{\khmerfont ប្រសព្វនៃសំណុំ} $\cap $})}{\reset@font\mtcSSfont 15}{subsection.2.2.2.1}}
+{\reset@font\mtcSSfont\mtc@string\contentsline{subsection}{\noexpand \leavevmode \numberline {2.2.2}Union ({\khmerfont ប្រជុំនៃសំណុំ} $ \cup $)}{\reset@font\mtcSSfont 16}{subsection.2.2.2.2}}
+{\reset@font\mtcSfont\mtc@string\contentsline{section}{\noexpand \leavevmode \numberline {2.3}Properties of Set Operation}{\reset@font\mtcSfont 16}{section.2.2.3}}
+{\reset@font\mtcSSfont\mtc@string\contentsline{subsection}{\noexpand \leavevmode \numberline {2.3.1}De Morgan ({{\khmerfont លក្ខណៈដឺម៉ះហ្គង់}})}{\reset@font\mtcSSfont 16}{subsection.2.2.3.1}}
+{\reset@font\mtcSSfont\mtc@string\contentsline{subsection}{\noexpand \leavevmode \numberline {2.3.2}Associative property ({{\khmerfont លក្ខណៈផ្គុំ}})}{\reset@font\mtcSSfont 17}{subsection.2.2.3.2}}
+{\reset@font\mtcSSfont\mtc@string\contentsline{subsection}{\noexpand \leavevmode \numberline {2.3.3}Distributive property ({{\khmerfont លក្ខណៈបំបែក}})}{\reset@font\mtcSSfont 17}{subsection.2.2.3.3}}
+{\reset@font\mtcSfont\mtc@string\contentsline{section}{\noexpand \leavevmode \textcolor {red}{\textbf {Lesson}} 3: \textcolor {blue}{Numbers}}{\reset@font\mtcSfont 18}{lesson.2.3}}
+{\reset@font\mtcSfont\mtc@string\contentsline{section}{\noexpand \leavevmode \numberline {3.1}Real Numbers ({{\khmerfont ចំនួនពិត}})}{\reset@font\mtcSfont 18}{section.2.3.1}}
+{\reset@font\mtcSSfont\mtc@string\contentsline{subsection}{\noexpand \leavevmode \numberline {3.1.1}The Number Line ({{\khmerfont {បន្ទាត់ចំនួន}}})}{\reset@font\mtcSSfont 18}{subsection.2.3.1.1}}
+{\reset@font\mtcSSfont\mtc@string\contentsline{subsection}{\noexpand \leavevmode \numberline {3.1.2}Comparing Real Numbers}{\reset@font\mtcSSfont 18}{subsection.2.3.1.2}}
+{\reset@font\mtcSSfont\mtc@string\contentsline{subsection}{\noexpand \leavevmode \numberline {3.1.3}Absolute Value ({{\khmerfont តម្លៃដាច់ខាត}})}{\reset@font\mtcSSfont 19}{subsection.2.3.1.3}}
+{\reset@font\mtcSfont\mtc@string\contentsline{section}{\noexpand \leavevmode \numberline {3.2}Classification of Real Numbers}{\reset@font\mtcSfont 19}{section.2.3.2}}
+{\reset@font\mtcSSfont\mtc@string\contentsline{subsection}{\noexpand \leavevmode \numberline {3.2.1}Rational Number}{\reset@font\mtcSSfont 20}{subsection.2.3.2.1}}
+{\reset@font\mtcSSfont\mtc@string\contentsline{subsection}{\noexpand \leavevmode \numberline {3.2.2}Irrational Numbers}{\reset@font\mtcSSfont 20}{subsection.2.3.2.2}}
+{\reset@font\mtcSSfont\mtc@string\contentsline{subsection}{\noexpand \leavevmode \numberline {3.2.3}Integers}{\reset@font\mtcSSfont 21}{subsection.2.3.2.3}}
+{\reset@font\mtcSSfont\mtc@string\contentsline{subsection}{\noexpand \leavevmode \numberline {3.2.4}Whole Numbers}{\reset@font\mtcSSfont 21}{subsection.2.3.2.4}}
+{\reset@font\mtcSSfont\mtc@string\contentsline{subsection}{\noexpand \leavevmode \numberline {3.2.5}Natural Number}{\reset@font\mtcSSfont 21}{subsection.2.3.2.5}}
+{\reset@font\mtcSfont\mtc@string\contentsline{section}{\noexpand \leavevmode \numberline {3.3}Radical Expressions ({{\khmerfont កន្សោមដែលមានរ៉ាឌីកាល់}})}{\reset@font\mtcSfont 21}{section.2.3.3}}
+{\reset@font\mtcSSfont\mtc@string\contentsline{subsection}{\noexpand \leavevmode \numberline {3.3.1}Square Root of Positive Real Number or Zero}{\reset@font\mtcSSfont 21}{subsection.2.3.3.1}}
+{\reset@font\mtcSSfont\mtc@string\contentsline{subsection}{\noexpand \leavevmode \numberline {3.3.2}Product and Quotient of Square Roots}{\reset@font\mtcSSfont 21}{subsection.2.3.3.2}}
+{\reset@font\mtcSSfont\mtc@string\contentsline{subsection}{\noexpand \leavevmode \numberline {3.3.3}Comparing Two Positive Square Roots}{\reset@font\mtcSSfont 22}{subsection.2.3.3.3}}
+{\reset@font\mtcSSfont\mtc@string\contentsline{subsection}{\noexpand \leavevmode \numberline {3.3.4}Rationalizing the Denominator}{\reset@font\mtcSSfont 22}{subsection.2.3.3.4}}
+{\reset@font\mtcSSfont\mtc@string\contentsline{subsection}{\noexpand \leavevmode \numberline {3.3.5}Simplifying Double Radicals ({{\khmerfont {ការសម្រួលរ៉ាឌីកាល់ពីរជាន់}}})}{\reset@font\mtcSSfont 22}{subsection.2.3.3.5}}
+{\reset@font\mtcSfont\mtc@string\contentsline{section}{\noexpand \leavevmode \numberline {3.4}Numeral System ({{\khmerfont ប្រព័ន្ធរបាប់}})}{\reset@font\mtcSfont 23}{section.2.3.4}}
+{\reset@font\mtcSSfont\mtc@string\contentsline{subsection}{\noexpand \leavevmode \numberline {3.4.1}Base 10 System (Decimal System)}{\reset@font\mtcSSfont 23}{subsection.2.3.4.1}}
+{\reset@font\mtcSSfont\mtc@string\contentsline{subsection}{\noexpand \leavevmode \numberline {3.4.2}Base 2 System (Binary System)}{\reset@font\mtcSSfont 23}{subsection.2.3.4.2}}
+{\reset@font\mtcSSfont\mtc@string\contentsline{subsection}{\noexpand \leavevmode \numberline {3.4.3}Converting Binary to Decimal}{\reset@font\mtcSSfont 24}{subsection.2.3.4.3}}
+{\reset@font\mtcSSfont\mtc@string\contentsline{subsection}{\noexpand \leavevmode \numberline {3.4.4}Converting Decimal to Binary}{\reset@font\mtcSSfont 24}{subsection.2.3.4.4}}
